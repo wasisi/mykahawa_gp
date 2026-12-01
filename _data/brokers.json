@@ -116,7 +116,7 @@
     "Machakos",
     "Meru",
     "Kiambu",
-    "Nyeri"
+    "Kericho"
    ],
    "first_sale": "2025-07-08",
    "last_sale": "2026-11-24",
@@ -304,8 +304,8 @@
    "season_share": 12.9,
    "counties": [
     "Kericho",
+    "Nandi",
     "Trans Nzoia",
-    "Baringo",
     "Kisii"
    ],
    "first_sale": "2025-07-08",
@@ -684,9 +684,9 @@
    "season_share": 6.8,
    "counties": [
     "Kisii",
-    "Kiambu",
     "Migori",
-    "Trans Nzoia"
+    "Kiambu",
+    "Nyamira"
    ],
    "first_sale": "2025-07-08",
    "last_sale": "2026-11-24",
@@ -875,7 +875,7 @@
     "Kericho",
     "Machakos",
     "Bungoma",
-    "Kisii"
+    "Nandi"
    ],
    "first_sale": "2025-07-08",
    "last_sale": "2026-11-24",
@@ -911,7 +911,7 @@
     {
      "name": "Labatai Estate",
      "url": "/producer/12173/labataiestate/",
-     "county": "",
+     "county": "Nandi",
      "tonnes": 82.2,
      "price": 325.12
     },
@@ -925,7 +925,7 @@
     {
      "name": "Labatai Estate",
      "url": "/producer/12168/labataiestate/",
-     "county": "",
+     "county": "Nandi",
      "tonnes": 48.2,
      "price": 312.35
     },
@@ -946,7 +946,7 @@
     {
      "name": "Elimo Farm",
      "url": "/producer/12210/elimofarm/",
-     "county": "",
+     "county": "Nandi",
      "tonnes": 29.4,
      "price": 301.74
     }
@@ -1154,6 +1154,7 @@
    "season_share": 2.5,
    "counties": [
     "Kericho",
+    "Nandi",
     "Machakos"
    ],
    "first_sale": "2026-07-28",
@@ -1190,7 +1191,7 @@
     {
      "name": "Labatai Estate",
      "url": "/producer/12173/labataiestate/",
-     "county": "",
+     "county": "Nandi",
      "tonnes": 9.8,
      "price": 284.96
     },
@@ -1247,6 +1248,7 @@
    "season_share": 2.8,
    "counties": [
     "Kericho",
+    "Nandi",
     "Bungoma"
    ],
    "first_sale": "2026-04-14",
@@ -1283,7 +1285,7 @@
     {
      "name": "Ab Njoro Estate",
      "url": "/producer/12661/ab_njoro_estate/",
-     "county": "",
+     "county": "Nandi",
      "tonnes": 9.2,
      "price": 332.23
     },
@@ -1311,14 +1313,14 @@
     {
      "name": "Chepisas F.C.S.",
      "url": "/producer/12332/chepisas_fcs/",
-     "county": "",
+     "county": "Nandi",
      "tonnes": 6.1,
      "price": 331.75
     },
     {
      "name": "Kibsoen F.C.S.",
      "url": "/producer/12349/kibsoen_fcs/",
-     "county": "",
+     "county": "Nandi",
      "tonnes": 5.8,
      "price": 332.32
     }
@@ -1470,7 +1472,7 @@
     {
      "name": "Oltotoi",
      "url": "/producer/12315/oltotoi/",
-     "county": "",
+     "county": "Embu",
      "tonnes": 8.9,
      "price": 173.91
     },

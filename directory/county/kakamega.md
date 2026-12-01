@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Kakamega County"
 heading: "Coffee cooperatives, factories and estates in Kakamega County"
-description: "35 coffee growers in Kakamega County, Kenya: 17 small estates, 12 cooperative societies, 6 factories. Names and growers (CBK) codes."
-lead: "MyKahawa lists 35 coffee growers in Kakamega County: 17 small estates, 12 cooperative societies, 6 factories."
+description: "37 coffee growers in Kakamega County, Kenya: 17 small estates, 12 cooperative societies, 6 factories. Names and growers (CBK) codes."
+lead: "MyKahawa lists 37 coffee growers in Kakamega County: 17 small estates, 12 cooperative societies, 6 factories."
 county: "Kakamega"
 breadcrumbs:
   - title: Directory

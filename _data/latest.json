@@ -348,10 +348,10 @@
   {
    "county": "Kericho",
    "slug": "kericho",
-   "growers": 38,
-   "tonnes": 174.1,
-   "aa": 327.62,
-   "ab": 320.7
+   "growers": 43,
+   "tonnes": 182.6,
+   "aa": 328.02,
+   "ab": 321.1
   },
   {
    "county": "Kiambu",
@@ -372,10 +372,10 @@
   {
    "county": "Bungoma",
    "slug": "bungoma",
-   "growers": 14,
-   "tonnes": 70.7,
+   "growers": 16,
+   "tonnes": 71.5,
    "aa": 335.8,
-   "ab": 333.35
+   "ab": 332.93
   },
   {
    "county": "Kisii",
@@ -400,6 +400,22 @@
    "tonnes": 32.4,
    "aa": 369.41,
    "ab": 344.06
+  },
+  {
+   "county": "Nyamira",
+   "slug": "nyamira",
+   "growers": 3,
+   "tonnes": 14.4,
+   "aa": 325.24,
+   "ab": 322.1
+  },
+  {
+   "county": "Nandi",
+   "slug": "nandi",
+   "growers": 8,
+   "tonnes": 11.3,
+   "aa": 335.13,
+   "ab": 310.69
   },
   {
    "county": "Trans Nzoia",

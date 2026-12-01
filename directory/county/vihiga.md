@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Vihiga County"
 heading: "Coffee cooperatives, factories and estates in Vihiga County"
-description: "1 coffee growers in Vihiga County, Kenya: 1 cooperative society. Names and growers (CBK) codes."
-lead: "MyKahawa lists 1 coffee growers in Vihiga County: 1 cooperative society."
+description: "2 coffee growers in Vihiga County, Kenya: 1 cooperative society. Names and growers (CBK) codes."
+lead: "MyKahawa lists 2 coffee growers in Vihiga County: 1 cooperative society."
 county: "Vihiga"
 breadcrumbs:
   - title: Directory

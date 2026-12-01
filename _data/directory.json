@@ -1,5 +1,5 @@
 {
- "growers_total": 3858,
+ "growers_total": 3859,
  "growers_mapped": 946,
  "grower_types": [
   {
@@ -20,7 +20,7 @@
   {
    "type": "Estate",
    "plural": "Estates",
-   "count": 529
+   "count": 530
   },
   {
    "type": "Other",
@@ -37,7 +37,7 @@
   {
    "county": "Kericho",
    "slug": "kericho",
-   "count": 296
+   "count": 380
   },
   {
    "county": "Meru",
@@ -62,17 +62,17 @@
   {
    "county": "Kisii",
    "slug": "kisii",
-   "count": 174
+   "count": 183
   },
   {
    "county": "Machakos",
    "slug": "machakos",
-   "count": 171
+   "count": 173
   },
   {
    "county": "Embu",
    "slug": "embu",
-   "count": 135
+   "count": 136
   },
   {
    "county": "Trans Nzoia",
@@ -87,17 +87,22 @@
   {
    "county": "Bungoma",
    "slug": "bungoma",
-   "count": 81
+   "count": 94
+  },
+  {
+   "county": "Nandi",
+   "slug": "nandi",
+   "count": 90
   },
   {
    "county": "Nakuru",
    "slug": "nakuru",
-   "count": 68
+   "count": 67
   },
   {
    "county": "Baringo",
    "slug": "baringo",
-   "count": 43
+   "count": 48
   },
   {
    "county": "Makueni",
@@ -107,27 +112,22 @@
   {
    "county": "Kakamega",
    "slug": "kakamega",
-   "count": 35
-  },
-  {
-   "county": "Migori",
-   "slug": "migori",
-   "count": 17
+   "count": 37
   },
   {
    "county": "Nyamira",
    "slug": "nyamira",
-   "count": 12
-  },
-  {
-   "county": "Nandi",
-   "slug": "nandi",
-   "count": 10
+   "count": 25
   },
   {
    "county": "Uasin Gishu",
    "slug": "uasin-gishu",
-   "count": 7
+   "count": 22
+  },
+  {
+   "county": "Migori",
+   "slug": "migori",
+   "count": 20
   },
   {
    "county": "Taita Taveta",
@@ -135,18 +135,48 @@
    "count": 6
   },
   {
+   "county": "Kisumu",
+   "slug": "kisumu",
+   "count": 5
+  },
+  {
+   "county": "Bomet",
+   "slug": "bomet",
+   "count": 4
+  },
+  {
+   "county": "Elegeyo Marakwet",
+   "slug": "elegeyo-marakwet",
+   "count": 4
+  },
+  {
+   "county": "Busia",
+   "slug": "busia",
+   "count": 3
+  },
+  {
+   "county": "Narok",
+   "slug": "narok",
+   "count": 3
+  },
+  {
+   "county": "Vihiga",
+   "slug": "vihiga",
+   "count": 2
+  },
+  {
+   "county": "Laikipia",
+   "slug": "laikipia",
+   "count": 2
+  },
+  {
    "county": "Siaya",
    "slug": "siaya",
    "count": 1
   },
   {
-   "county": "Vihiga",
-   "slug": "vihiga",
-   "count": 1
-  },
-  {
-   "county": "Busia",
-   "slug": "busia",
+   "county": "Homa Bay",
+   "slug": "homa-bay",
    "count": 1
   }
  ],

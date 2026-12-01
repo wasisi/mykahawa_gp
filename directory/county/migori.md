@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Migori County"
 heading: "Coffee cooperatives, factories and estates in Migori County"
-description: "17 coffee growers in Migori County, Kenya: 11 cooperative societies, 6 factories. Names and growers (CBK) codes."
-lead: "MyKahawa lists 17 coffee growers in Migori County: 11 cooperative societies, 6 factories."
+description: "20 coffee growers in Migori County, Kenya: 11 cooperative societies, 6 factories, 1 estate, 1 small estate. Names and growers (CBK) codes."
+lead: "MyKahawa lists 20 coffee growers in Migori County: 11 cooperative societies, 6 factories, 1 estate, 1 small estate."
 county: "Migori"
 breadcrumbs:
   - title: Directory

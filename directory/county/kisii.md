@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Kisii County"
 heading: "Coffee cooperatives, factories and estates in Kisii County"
-description: "174 coffee growers in Kisii County, Kenya: 86 factories, 51 small estates, 19 cooperative societies, 17 estates. Names and growers (CBK) codes."
-lead: "MyKahawa lists 174 coffee growers in Kisii County: 86 factories, 51 small estates, 19 cooperative societies, 17 estates."
+description: "183 coffee growers in Kisii County, Kenya: 86 factories, 52 small estates, 23 estates, 20 cooperative societies. Names and growers (CBK) codes."
+lead: "MyKahawa lists 183 coffee growers in Kisii County: 86 factories, 52 small estates, 23 estates, 20 cooperative societies."
 county: "Kisii"
 breadcrumbs:
   - title: Directory

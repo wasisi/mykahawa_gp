@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Uasin Gishu County"
 heading: "Coffee cooperatives, factories and estates in Uasin Gishu County"
-description: "7 coffee growers in Uasin Gishu County, Kenya: 5 cooperative societies, 2 small estates. Names and growers (CBK) codes."
-lead: "MyKahawa lists 7 coffee growers in Uasin Gishu County: 5 cooperative societies, 2 small estates."
+description: "22 coffee growers in Uasin Gishu County, Kenya: 5 small estates, 5 cooperative societies, 2 estates. Names and growers (CBK) codes."
+lead: "MyKahawa lists 22 coffee growers in Uasin Gishu County: 5 small estates, 5 cooperative societies, 2 estates."
 county: "Uasin Gishu"
 breadcrumbs:
   - title: Directory

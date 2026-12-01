@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Busia County"
 heading: "Coffee cooperatives, factories and estates in Busia County"
-description: "1 coffee growers in Busia County, Kenya: 1 factory. Names and growers (CBK) codes."
-lead: "MyKahawa lists 1 coffee growers in Busia County: 1 factory."
+description: "3 coffee growers in Busia County, Kenya: 2 estates, 1 factory. Names and growers (CBK) codes."
+lead: "MyKahawa lists 3 coffee growers in Busia County: 2 estates, 1 factory."
 county: "Busia"
 breadcrumbs:
   - title: Directory

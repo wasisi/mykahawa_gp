@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Bungoma County"
 heading: "Coffee cooperatives, factories and estates in Bungoma County"
-description: "81 coffee growers in Bungoma County, Kenya: 42 factories, 39 cooperative societies. Names and growers (CBK) codes."
-lead: "MyKahawa lists 81 coffee growers in Bungoma County: 42 factories, 39 cooperative societies."
+description: "94 coffee growers in Bungoma County, Kenya: 43 factories, 40 cooperative societies, 4 estates. Names and growers (CBK) codes."
+lead: "MyKahawa lists 94 coffee growers in Bungoma County: 43 factories, 40 cooperative societies, 4 estates."
 county: "Bungoma"
 breadcrumbs:
   - title: Directory
