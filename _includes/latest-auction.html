@@ -7,8 +7,7 @@ Usage: {% include latest-auction.html %}  or  {% include latest-auction.html ful
 {% assign L = site.data.latest %}
 {% if L %}
 <div class="mk-latest">
-  <p class="mk-eyebrow mb-1">Latest auction</p>
-  <h2 id="latest-auction">Sale {{ L.sale }} of {{ L.season }}, {{ L.date | date: "%-d %B %Y" }}</h2>
+  <h2 id="latest-auction">Latest auction: sale {{ L.sale }} of {{ L.season }}, {{ L.date | date: "%-d %B %Y" }}</h2>
 
   <div class="mk-stats mb-4">
     <div class="mk-stat"><span class="mk-stat-value">US${{ L.price | round }}</span><span class="mk-stat-label">average per 50 kg bag (US${{ L.price | divided_by: 50.0 | round: 2 }} per kg){% if L.vs_prev %}, {% if L.vs_prev > 0 %}+{% endif %}{{ L.vs_prev }}% on Sale {{ L.prev.sale }}{% endif %}</span></div>

@@ -9,7 +9,6 @@ layout: base
         <li><a href="/reports/">Market reports</a></li>
       </ol>
     </nav>
-    <p class="mk-report-kicker">MyKahawa market report</p>
     <h1>{{ page.heading | default: page.title }}</h1>
     {% if page.lead %}<p class="lead">{{ page.lead }}</p>{% endif %}
     <p class="mk-note mb-0">Published {{ page.date | date: "%-d %B %Y" }} · Data: Nairobi Coffee Exchange auction results, {{ site.data.market.first_sale | date: "%B %Y" }} – {{ site.data.market.last_sale | date: "%B %Y" }}</p>

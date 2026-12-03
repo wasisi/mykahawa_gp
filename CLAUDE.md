@@ -15,9 +15,14 @@ Styling:
   files (`_styles.scss`, `_site.scss`, …). Put new styles there and use its `$mk-*`
   variables (`$mk-green` #4b8030 = brand green, `$mk-coffee` #3b2a20 = brand brown-dark,
   `$mk-cream` #f7f3ee).
-- Known gap: the site still uses Merriweather / Source Sans (and Raleway / Open Sans in
-  old files), not the brand's Helvetica Neue + Bebas Neue. Don't copy those fonts into
-  new work. Switching the whole site over is a separate, deliberate change, so ask first.
+- Type follows the brand: Helvetica Neue system stack (`$mk-font`) plus self-hosted Bebas
+  Neue (`theme/fonts/`, `$mk-display`) for prices and big numbers only. Headings alternate
+  Bold/Light in **sentence case**: no uppercase anywhere (headings, buttons, badges, nav),
+  matching the shop. No eyebrow labels, no coloured stripe down one side of a box.
+  Don't reintroduce Merriweather/Source Sans/Raleway.
+- Link hover, cards, dividers (`hr` = route line), captions and placeholders are brought
+  in line with the brand at the end of `_mk.scss`; the old red (`#cc3d3b`) is not a brand
+  colour.
 
 Brand assets in this project:
 

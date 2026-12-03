@@ -10,7 +10,6 @@ Usage: {% include data-gaps.html %}   or   {% include data-gaps.html short=true 
 <p class="mk-note">Missing: all sales{% for r in G.ranges %} between {{ r.after | date: "%-d %B %Y" }} and {{ r.before | date: "%-d %B %Y" }}{% endfor %}{% for s in G.sales %}{% if forloop.first %}, and Sale{% if G.sales.size > 1 %}s{% endif %}{% elsif forloop.last %} and{% else %},{% endif %} {{ s.sale }} ({{ s.week | date: "%B %Y" }}){% endfor %}. Have the NCE results for these sales? <a href="/#help-fill-the-gaps">Send them to us</a>.</p>
 {% else %}
 <div class="mk-gaps">
-  <p class="mk-eyebrow mb-1">Help fill the gaps</p>
   <h2 id="help-fill-the-gaps">Do you have old Nairobi Coffee Exchange results?</h2>
   <div class="row">
     <div class="col-lg-7">

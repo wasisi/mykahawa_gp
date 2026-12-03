@@ -9,7 +9,6 @@ $mk-coffee-2: #5a4031;
 $mk-cream: #f7f3ee;
 $mk-green: #4b8030;
 $mk-green-dark: #355b22;
-$mk-red: #b5302e;      // darker than the logo red so white text passes WCAG AA
 $mk-ink: #3b2a20;      // body text = brand brown-dark
 $mk-muted: #5f5750;
 $mk-line: #e6e0d8;
@@ -35,13 +34,14 @@ body {
   background: #fff;
 }
 
-// Signature heading rhythm: uppercase, alternating Bold (h1/h3/h5) and Light (h2/h4).
+// Heading rhythm: sentence case (no uppercase, as on the shop), alternating Bold (h1/h3/h5)
+// and Light (h2/h4).
 h1, h2, h3, h4, h5, .h1, .h2, .h3, .h4, .h5 {
   font-family: $mk-font;
   color: $mk-brown;
   line-height: 1.2;
-  text-transform: uppercase;
-  letter-spacing: .02em;
+  text-transform: none;
+  letter-spacing: 0;
 }
 h1, .h1, h3, .h3, h5, .h5 { font-weight: 700; }
 h2, .h2, h4, .h4 { font-weight: 300; }
@@ -51,11 +51,12 @@ h3, .h3 { font-size: 1.15rem; }
 h4, .h4 { font-size: 1.1rem; }
 h5, .h5 { font-size: 1rem; }
 
-// Display accent for big numbers, prices and eyebrow labels.
+// Bebas Neue: big numbers and prices only (no eyebrow labels, as on the shop).
 .mk-display { font-family: $mk-display; font-weight: 400; letter-spacing: .03em; text-transform: none; }
 
 a { color: $mk-green-dark; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; }
-a:hover, a:focus { color: $mk-red; }
+// Hover stays within the two brand colours (the old theme used red).
+a:hover, a:focus { color: $mk-brown; text-decoration-thickness: 2px; }
 .btn, .nav-link, .navbar-brand, .mk-card, .mk-stat a { text-decoration: none; }
 
 strong { color: inherit; }
@@ -91,15 +92,15 @@ input[type="checkbox"], input[type="radio"] { width: auto; padding: 0; }
   display: flex; align-items: center; padding: .25rem 0;
   .mk-logo { display: block; height: 48px; width: auto; }
 }
-// Brand buttons: bold uppercase, .04em tracking, radius 4px, green → green-dark.
+// Brand buttons: bold, sentence case, radius 4px, green → green-dark.
 .mk-btn-accent {
   background: $mk-green; color: #fff !important; border: 0; font-weight: 700;
-  text-transform: uppercase !important; letter-spacing: .04em !important; border-radius: 4px;
+  text-transform: none !important; letter-spacing: 0 !important; border-radius: 4px;
   &:hover, &:focus { background: $mk-green-dark; color: #fff; }
 }
 .mk-btn-outline {
   border: 2px solid currentColor; color: inherit; font-weight: 700; background: transparent;
-  text-transform: uppercase !important; letter-spacing: .04em !important; border-radius: 4px;
+  text-transform: none !important; letter-spacing: 0 !important; border-radius: 4px;
   &:hover, &:focus { background: rgba(255,255,255,.12); color: inherit; }
 }
 
@@ -175,9 +176,12 @@ a.mk-card:hover, a.mk-card:focus { color: $mk-ink; box-shadow: 0 6px 20px rgba(5
   th, td { padding: .55rem .8rem; border-bottom: 1px solid $mk-line; vertical-align: top; }
   tbody tr:hover { background: #fbf9f6; }
   .num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
-  caption { caption-side: top; color: $mk-muted; padding: .5rem .8rem; }
+  caption { caption-side: top; color: $mk-muted; padding: .5rem .8rem; line-height: 1.2; }
 }
-.mk-badge { display: inline-block; font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: .15rem .55rem; border-radius: 1rem; background: $mk-cream; color: $mk-brown; white-space: nowrap; }
+// Captions and table notes: bold title, regular text, line spacing 1.2.
+figcaption, .mk-caption { font-size: .9rem; line-height: 1.2; color: $mk-muted; strong, b { color: $mk-brown; } }
+.mk-table caption strong, .mk-table caption b { color: $mk-brown; }
+.mk-badge { display: inline-block; font-size: .85rem; font-weight: 400; text-transform: none; letter-spacing: 0; padding: .15rem .55rem; border-radius: 1rem; background: $mk-cream; color: $mk-brown; white-space: nowrap; }
 .mk-count { color: $mk-muted; font-size: .95rem; margin: .5rem 0; }
 
 // ---------------------------------------------------------------- map
@@ -202,7 +206,7 @@ a.mk-card:hover, a.mk-card:focus { color: $mk-ink; box-shadow: 0 6px 20px rgba(5
   a:hover, a:focus { color: #cfe8bf; }
   li { margin-bottom: .35rem; }
   .mk-footer-brand .mk-logo { display: block; width: 180px; height: auto; }
-  .mk-footer-heading { color: #fff; font-family: inherit; font-size: 1rem; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; }
+  .mk-footer-heading { color: #fff; font-family: inherit; font-size: 1rem; font-weight: 700; text-transform: none; letter-spacing: 0; }
   .mk-footer-legal { border-top: 1px solid rgba(255,255,255,.15); padding-top: 1.25rem; margin: 1rem 0 0; color: rgba(255,255,255,.7); }
 }
 
@@ -210,10 +214,10 @@ a.mk-card:hover, a.mk-card:focus { color: $mk-ink; box-shadow: 0 6px 20px rgba(5
 #main-content > header { background: $mk-cream; border-bottom: 1px solid $mk-line; padding: 1.5rem 0; margin-bottom: 1.5rem; }
 #main-content > header h1 { font-size: #{"clamp(1.6rem, 1.2rem + 1.5vw, 2.2rem)"}; }
 
-// Undo older theme rules: uppercase nav, title-case buttons, shaded row headers.
+// Undo older theme rules: uppercase nav and buttons, shaded row headers.
 .mk-header .navbar-nav > .nav-item { margin-left: 0; }
 .mk-header .navbar-nav > .nav-item > .nav-link { font-family: inherit; text-transform: none; letter-spacing: 0; font-size: 1rem; white-space: nowrap; padding-left: .7rem !important; padding-right: .7rem !important; }
-.btn { font-family: $mk-font; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; border-radius: 4px; }
+.btn { font-family: $mk-font; font-weight: 700; text-transform: none; letter-spacing: 0; border-radius: 4px; }
 // The old theme (_styles.scss) forces 18px on every .btn; small buttons (table rows, nav,
 // footer) must stay smaller than the body text.
 .btn-sm { font-size: .875rem !important; padding: .25rem .6rem; line-height: 1.4; }
@@ -221,15 +225,35 @@ a.mk-card:hover, a.mk-card:focus { color: $mk-ink; box-shadow: 0 6px 20px rgba(5
 .text-muted { color: $mk-muted !important; }  // Bootstrap's grey fails WCAG AA contrast
 .btn-outline-secondary { color: $mk-coffee-2; border-color: $mk-coffee-2; background: #fff; }
 .btn-outline-secondary:hover, .btn-outline-secondary:focus { color: #fff; background: $mk-coffee-2; border-color: $mk-coffee-2; }
+.text-secondary { color: $mk-muted !important; }
+
+// Bootstrap cards (grower/trader/project meta boxes, sidebars): brand cards are white,
+// 1px #E6E0D8 border, radius 8px. Border/rounding utilities on a card still win.
+.card { background: #fff; border: 1px solid $mk-line; border-radius: .5rem; }
+.card.bg-light { background: #fff !important; }
+.card-title { color: $mk-brown; }
+
+// The old theme's blue-grey placeholders.
+input::placeholder, textarea::placeholder { color: $mk-muted; opacity: .85; }
+
+// Brand divider: green route line with five white-filled dots (farm-to-cup journey).
+hr, .mk-route {
+  border: 0; height: 12px; margin: 2rem 0;
+  background:
+    radial-gradient(circle, #fff 0 2.5px, $mk-green 3px 5px, transparent 5.5px) 0 0 / 20% 100% repeat-x,
+    linear-gradient($mk-green, $mk-green) center / 100% 2px no-repeat;
+}
+
+// Certification badges: green outline (Roast/Origin badges use the cream .mk-badge).
+.mk-badge-cert { background: transparent; color: $mk-green-dark; box-shadow: inset 0 0 0 1px $mk-green; }
 
 // Glossary
 .mk-glossary-index { font-size: 1.1rem; a { display: inline-block; padding: .1rem .45rem; } }
 .mk-glossary { margin-bottom: 0; dt { margin-top: .9rem; color: $mk-coffee; } dd { margin-left: 0; } }
 
 // Reports
-.mk-report-kicker { font-family: $mk-display; letter-spacing: .06em; font-weight: 400; color: $mk-green-dark; margin-bottom: .25rem; font-size: 1.25rem; }
 .mk-report { h2 { margin-top: 2rem; } .mk-table-wrap { margin: 1rem 0 1.25rem; } }
-.mk-findings { background: $mk-cream; border-left: 4px solid $mk-green; padding: 1rem 1.25rem 1rem 2.25rem; border-radius: .25rem; li { margin-bottom: .4rem; } }
+.mk-findings { background: $mk-cream; padding: 1rem 1.25rem 1rem 2.25rem; border-radius: .5rem; li { margin-bottom: .4rem; } }
 .mk-bar { display: flex; align-items: center; gap: .5rem; min-width: 9rem; }
 .mk-bar span.mk-bar-fill { display: inline-block; height: .7rem; background: $mk-green; border-radius: 0 3px 3px 0; }
 
@@ -238,11 +262,9 @@ a.mk-card:hover, a.mk-card:focus { color: $mk-ink; box-shadow: 0 6px 20px rgba(5
   background: $mk-coffee; color: #fff; padding: 3rem 0;
   h2 { color: #fff; margin-bottom: .75rem; }
   .lead { color: rgba(255,255,255,.9); max-width: 34rem; }
-  .mk-eyebrow { color: #a6d18a; }   // light green: readable on brown (7:1)
 }
 
 // Latest auction (homepage and prices page)
-.mk-eyebrow { font-family: $mk-display; font-size: 1.25rem; letter-spacing: .06em; color: $mk-green-dark; }
 .mk-ranked {
   list-style: none; counter-reset: rank; padding: 0;
   li {
@@ -267,3 +289,4 @@ a.mk-card:hover, a.mk-card:focus { color: $mk-ink; box-shadow: 0 6px 20px rgba(5
 
 // Sticky sidebars must never be taller than the screen, or their bottom can't be reached.
 .side .sticky-top { max-height: calc(100vh - 1rem); overflow-y: auto; top: .5rem; }
+.list-title { text-transform: none; }
