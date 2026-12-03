@@ -1,31 +1,31 @@
 {
- "growers_total": 3859,
+ "growers_total": 3875,
  "growers_mapped": 946,
  "grower_types": [
   {
    "type": "Small estate",
    "plural": "Small estates",
-   "count": 1380
+   "count": 1382
   },
   {
    "type": "Factory",
    "plural": "Factories",
-   "count": 1128
+   "count": 1129
   },
   {
    "type": "Cooperative society",
    "plural": "Cooperative societies",
-   "count": 611
+   "count": 613
   },
   {
    "type": "Estate",
    "plural": "Estates",
-   "count": 530
+   "count": 536
   },
   {
    "type": "Other",
    "plural": "Other",
-   "count": 210
+   "count": 215
   }
  ],
  "grower_counties": [
@@ -37,7 +37,7 @@
   {
    "county": "Kericho",
    "slug": "kericho",
-   "count": 380
+   "count": 383
   },
   {
    "county": "Meru",
@@ -57,7 +57,7 @@
   {
    "county": "Kirinyaga",
    "slug": "kirinyaga",
-   "count": 208
+   "count": 210
   },
   {
    "county": "Kisii",
@@ -77,7 +77,7 @@
   {
    "county": "Trans Nzoia",
    "slug": "trans-nzoia",
-   "count": 119
+   "count": 120
   },
   {
    "county": "Tharaka Nithi",
@@ -85,14 +85,14 @@
    "count": 116
   },
   {
-   "county": "Bungoma",
-   "slug": "bungoma",
+   "county": "Nandi",
+   "slug": "nandi",
    "count": 94
   },
   {
-   "county": "Nandi",
-   "slug": "nandi",
-   "count": 90
+   "county": "Bungoma",
+   "slug": "bungoma",
+   "count": 94
   },
   {
    "county": "Nakuru",
@@ -102,7 +102,7 @@
   {
    "county": "Baringo",
    "slug": "baringo",
-   "count": 48
+   "count": 49
   },
   {
    "county": "Makueni",
@@ -137,12 +137,12 @@
   {
    "county": "Kisumu",
    "slug": "kisumu",
-   "count": 5
+   "count": 6
   },
   {
    "county": "Bomet",
    "slug": "bomet",
-   "count": 4
+   "count": 5
   },
   {
    "county": "Elegeyo Marakwet",
@@ -177,6 +177,11 @@
   {
    "county": "Homa Bay",
    "slug": "homa-bay",
+   "count": 1
+  },
+  {
+   "county": "Garissa",
+   "slug": "garissa",
    "count": 1
   }
  ],

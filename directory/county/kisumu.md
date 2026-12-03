@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Kisumu County"
 heading: "Coffee cooperatives, factories and estates in Kisumu County"
-description: "5 coffee growers in Kisumu County, Kenya: 3 estates. Names and growers (CBK) codes."
-lead: "MyKahawa lists 5 coffee growers in Kisumu County: 3 estates."
+description: "6 coffee growers in Kisumu County, Kenya: 3 estates. Names and growers (CBK) codes."
+lead: "MyKahawa lists 6 coffee growers in Kisumu County: 3 estates."
 county: "Kisumu"
 breadcrumbs:
   - title: Directory

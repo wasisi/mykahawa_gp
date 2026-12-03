@@ -1,346 +1,346 @@
 {
- "date": "2026-11-24",
+ "date": "2026-12-01",
  "season": "2026/27",
- "sale": 8,
- "lots": 1019,
- "no_bid": 4,
- "tonnes": 1043.7,
- "bags": 20874,
- "usd": 6239037,
- "price": 298.9,
+ "sale": 9,
+ "lots": 1159,
+ "no_bid": 7,
+ "tonnes": 1380.3,
+ "bags": 27605,
+ "usd": 8588597,
+ "price": 311.12,
  "prev": {
-  "date": "2026-11-17",
-  "sale": 7,
-  "season": "2026/27",
-  "price": 301.16,
-  "tonnes": 1248.4
- },
- "vs_prev": -0.8,
- "year_ago": {
-  "date": "2025-11-25",
+  "date": "2026-11-24",
   "sale": 8,
-  "season": "2025/26",
-  "price": 387.67,
-  "tonnes": 892.1
+  "season": "2026/27",
+  "price": 298.9,
+  "tonnes": 1043.7
  },
- "vs_year": -22.9,
+ "vs_prev": 4.1,
+ "year_ago": {
+  "date": "2025-12-02",
+  "sale": 9,
+  "season": "2025/26",
+  "price": 396.79,
+  "tonnes": 1205.6
+ },
+ "vs_year": -21.6,
  "season_to_date": {
-  "sales": 8,
-  "tonnes": 7808,
-  "price": 299.25,
-  "last_sales": 8,
-  "last_tonnes": 5312,
-  "last_price": 385.18,
+  "sales": 9,
+  "tonnes": 9188,
+  "price": 301.03,
+  "last_sales": 9,
+  "last_tonnes": 6517,
+  "last_price": 387.33,
   "vs_last": -22.3,
-  "tonnes_vs_last": 47.0
+  "tonnes_vs_last": 41.0
  },
  "grades": [
   {
    "grade": "AA",
-   "lots": 184,
-   "tonnes": 235.3,
-   "price": 346.98,
-   "low": 258.0,
-   "high": 383.0,
-   "prev": 342.27,
-   "vs_prev": 1.4,
-   "year_ago": 418.23,
-   "vs_year": -17.0
+   "lots": 234,
+   "tonnes": 332.1,
+   "price": 348.58,
+   "low": 175.0,
+   "high": 422.0,
+   "prev": 346.98,
+   "vs_prev": 0.5,
+   "year_ago": 433.58,
+   "vs_year": -19.6
   },
   {
    "grade": "AB",
-   "lots": 222,
-   "tonnes": 418.0,
-   "price": 324.91,
-   "low": 150.0,
-   "high": 380.0,
-   "prev": 326.31,
-   "vs_prev": -0.4,
-   "year_ago": 402.48,
-   "vs_year": -19.3
+   "lots": 267,
+   "tonnes": 593.9,
+   "price": 329.57,
+   "low": 154.0,
+   "high": 381.0,
+   "prev": 324.91,
+   "vs_prev": 1.4,
+   "year_ago": 400.38,
+   "vs_year": -17.7
   },
   {
    "grade": "PB",
-   "lots": 130,
-   "tonnes": 55.3,
-   "price": 312.48,
-   "low": 151.0,
-   "high": 355.0,
-   "prev": 316.15,
-   "vs_prev": -1.2,
-   "year_ago": 396.98,
-   "vs_year": -21.3
+   "lots": 142,
+   "tonnes": 71.2,
+   "price": 324.13,
+   "low": 160.0,
+   "high": 376.0,
+   "prev": 312.48,
+   "vs_prev": 3.7,
+   "year_ago": 396.7,
+   "vs_year": -18.3
   },
   {
    "grade": "C",
-   "lots": 162,
-   "tonnes": 93.0,
-   "price": 288.61,
-   "low": 130.0,
+   "lots": 217,
+   "tonnes": 170.1,
+   "price": 293.11,
+   "low": 100.0,
    "high": 329.0,
-   "prev": 287.14,
-   "vs_prev": 0.5,
-   "year_ago": 370.7,
-   "vs_year": -22.1
+   "prev": 288.61,
+   "vs_prev": 1.6,
+   "year_ago": 358.53,
+   "vs_year": -18.2
   },
   {
    "grade": "E",
-   "lots": 11,
-   "tonnes": 5.4,
-   "price": 351.62,
-   "low": 327.0,
-   "high": 374.0,
-   "prev": 325.65,
-   "vs_prev": 8.0,
-   "year_ago": 385.28,
-   "vs_year": -8.7
+   "lots": 18,
+   "tonnes": 7.8,
+   "price": 344.1,
+   "low": 280.0,
+   "high": 366.0,
+   "prev": 351.62,
+   "vs_prev": -2.1,
+   "year_ago": 385.3,
+   "vs_year": -10.7
   },
   {
    "grade": "TT",
-   "lots": 55,
-   "tonnes": 25.9,
-   "price": 271.7,
-   "low": 142.0,
-   "high": 327.0,
-   "prev": 260.62,
-   "vs_prev": 4.3,
-   "year_ago": 367.01,
-   "vs_year": -26.0
+   "lots": 49,
+   "tonnes": 25.7,
+   "price": 285.02,
+   "low": 163.0,
+   "high": 322.0,
+   "prev": 271.7,
+   "vs_prev": 4.9,
+   "year_ago": 354.43,
+   "vs_year": -19.6
   },
   {
    "grade": "T",
-   "lots": 59,
-   "tonnes": 25.8,
-   "price": 174.82,
-   "low": 85.0,
-   "high": 284.0,
-   "prev": 219.04,
-   "vs_prev": -20.2,
-   "year_ago": 218.61,
-   "vs_year": -20.0
+   "lots": 65,
+   "tonnes": 36.5,
+   "price": 205.87,
+   "low": 91.0,
+   "high": 272.0,
+   "prev": 174.82,
+   "vs_prev": 17.8,
+   "year_ago": 243.59,
+   "vs_year": -15.5
   },
   {
    "grade": "MH",
-   "lots": 35,
-   "tonnes": 49.8,
-   "price": 202.34,
-   "low": 130.0,
-   "high": 224.0,
-   "prev": 207.86,
-   "vs_prev": -2.7,
-   "year_ago": 302.75,
-   "vs_year": -33.2
+   "lots": 30,
+   "tonnes": 53.1,
+   "price": 202.27,
+   "low": 185.0,
+   "high": 220.0,
+   "prev": 202.34,
+   "vs_prev": -0.0,
+   "year_ago": 298.9,
+   "vs_year": -32.3
   },
   {
    "grade": "ML",
-   "lots": 24,
-   "tonnes": 13.9,
-   "price": 112.83,
-   "low": 50.0,
-   "high": 148.0,
-   "prev": 88.27,
-   "vs_prev": 27.8,
-   "year_ago": 160.52,
-   "vs_year": -29.7
+   "lots": 26,
+   "tonnes": 18.6,
+   "price": 105.14,
+   "low": 68.0,
+   "high": 160.0,
+   "prev": 112.83,
+   "vs_prev": -6.8,
+   "year_ago": 162.28,
+   "vs_year": -35.2
   }
  ],
  "best_growers": {
   "AA": [
    {
-    "name": "Mukure Factory",
-    "url": "/producer/8944/mukure_factory/",
-    "county": "Kirinyaga",
+    "name": "Tegu Factory",
+    "url": "/producer/8893/tegu_factory/",
+    "county": "Nyeri",
     "type": "Factory",
-    "bags": 21,
-    "price": 383.0
+    "bags": 91,
+    "price": 402.48
    },
    {
-    "name": "Konyu Factory",
-    "url": "/producer/8940/konyu_factory/",
+    "name": "Gathaithi Factory1",
+    "url": "/producer/8844/gathaithi_factory1/",
+    "county": "Nyeri",
+    "type": "Factory",
+    "bags": 110,
+    "price": 400.0
+   },
+   {
+    "name": "Karogoto Factory",
+    "url": "/producer/8894/karogoto_factory/",
+    "county": "Nyeri",
+    "type": "Factory",
+    "bags": 98,
+    "price": 400.0
+   },
+   {
+    "name": "Gakuyu-Ini Factory",
+    "url": "/producer/9009/gakuyuini_factory/",
     "county": "Kirinyaga",
     "type": "Factory",
-    "bags": 107,
+    "bags": 182,
+    "price": 400.0
+   },
+   {
+    "name": "Ngochi",
+    "url": "/producer/8515/ngochi/",
+    "county": "Kiambu",
+    "type": "Factory",
+    "bags": 14,
+    "price": 388.0
+   },
+   {
+    "name": "Kegwa Factory",
+    "url": "/producer/9018/kegwa_factory/",
+    "county": "Kirinyaga",
+    "type": "Factory",
+    "bags": 92,
+    "price": 385.0
+   },
+   {
+    "name": "Karatina Factory",
+    "url": "/producer/8820/karatina_factory/",
+    "county": "Nyeri",
+    "type": "Factory",
+    "bags": 50,
     "price": 382.0
-   },
-   {
-    "name": "Kagumoini Factory (Mugaga F.C.S. Ltd)",
-    "url": "/producer/8919/kagumoini_factory_mugaga_fcs_ltd/",
-    "county": "Nyeri",
-    "type": "Factory",
-    "bags": 59,
-    "price": 382.0
-   },
-   {
-    "name": "Ndima-Ini Factory",
-    "url": "/producer/8813/ndimaini_factory/",
-    "county": "Nyeri",
-    "type": "Factory",
-    "bags": 74,
-    "price": 380.0
-   },
-   {
-    "name": "Ruarai Factory",
-    "url": "/producer/8876/ruarai_factory/",
-    "county": "Nyeri",
-    "type": "Factory",
-    "bags": 133,
-    "price": 380.0
-   },
-   {
-    "name": "Muthuthuini Factory",
-    "url": "/producer/8879/muthuthuini_factory/",
-    "county": "Nyeri",
-    "type": "Factory",
-    "bags": 120,
-    "price": 377.0
-   },
-   {
-    "name": "Kigutha and Kigutha Farmers Co-Op",
-    "url": "/producer/7462/kigutha_and_kigutha_farmers_coop/",
-    "county": "Kiambu",
-    "type": "Estate",
-    "bags": 12,
-    "price": 377.0
-   },
-   {
-    "name": "Kiamabara Factory",
-    "url": "/producer/8920/kiamabara_factory/",
-    "county": "Nyeri",
-    "type": "Factory",
-    "bags": 132,
-    "price": 376.5
-   }
-  ],
-  "AB": [
-   {
-    "name": "Kiganjo Factory",
-    "url": "/producer/8568/kiganjo_factory/",
-    "county": "Kiambu",
-    "type": "Factory",
-    "bags": 38,
-    "price": 380.0
-   },
-   {
-    "name": "Mukure Factory",
-    "url": "/producer/8944/mukure_factory/",
-    "county": "Kirinyaga",
-    "type": "Factory",
-    "bags": 16,
-    "price": 373.0
-   },
-   {
-    "name": "Marumi Factory",
-    "url": "/producer/8730/marumi_factory/",
-    "county": "Murang'a",
-    "type": "Factory",
-    "bags": 57,
-    "price": 371.0
-   },
-   {
-    "name": "Wahundura Factory",
-    "url": "/producer/8690/wahundura_factory/",
-    "county": "Murang'a",
-    "type": "Factory",
-    "bags": 67,
-    "price": 370.0
-   },
-   {
-    "name": "Gititu Factory (Kiambu)",
-    "url": "/producer/8506/gititu_factory_kiambu/",
-    "county": "Kiambu",
-    "type": "Factory",
-    "bags": 23,
-    "price": 370.0
    },
    {
     "name": "Kanake Factory",
     "url": "/producer/8532/kanake_factory/",
     "county": "Kiambu",
     "type": "Factory",
-    "bags": 7,
-    "price": 363.0
-   },
+    "bags": 12,
+    "price": 382.0
+   }
+  ],
+  "AB": [
    {
-    "name": "Kamichee Factory",
-    "url": "/producer/8643/kamichee_factory/",
-    "county": "Murang'a",
-    "type": "Factory",
-    "bags": 15,
-    "price": 360.0
-   },
-   {
-    "name": "Mukui Factory (Ruthaka F.C.S. Ltd)",
-    "url": "/producer/8880/mukui_factory_ruthaka_fcs_ltd/",
+    "name": "Karogoto Factory",
+    "url": "/producer/8894/karogoto_factory/",
     "county": "Nyeri",
     "type": "Factory",
-    "bags": 69,
-    "price": 360.0
+    "bags": 65,
+    "price": 381.0
+   },
+   {
+    "name": "Mutuya",
+    "url": "/producer/8514/mutuya/",
+    "county": "Kiambu",
+    "type": "Factory",
+    "bags": 37,
+    "price": 380.0
+   },
+   {
+    "name": "Ngochi",
+    "url": "/producer/8515/ngochi/",
+    "county": "Kiambu",
+    "type": "Factory",
+    "bags": 10,
+    "price": 380.0
+   },
+   {
+    "name": "Gathaithi Factory1",
+    "url": "/producer/8844/gathaithi_factory1/",
+    "county": "Nyeri",
+    "type": "Factory",
+    "bags": 103,
+    "price": 380.0
+   },
+   {
+    "name": "Kanake Factory",
+    "url": "/producer/8532/kanake_factory/",
+    "county": "Kiambu",
+    "type": "Factory",
+    "bags": 8,
+    "price": 380.0
+   },
+   {
+    "name": "Kirura Factory",
+    "url": "/producer/8526/kirura_factory/",
+    "county": "Kiambu",
+    "type": "Factory",
+    "bags": 42,
+    "price": 380.0
+   },
+   {
+    "name": "Tegu Factory",
+    "url": "/producer/8893/tegu_factory/",
+    "county": "Nyeri",
+    "type": "Factory",
+    "bags": 23,
+    "price": 380.0
+   },
+   {
+    "name": "Kagwanja Factory",
+    "url": "/producer/8525/kagwanja_factory/",
+    "county": "Kiambu",
+    "type": "Factory",
+    "bags": 36,
+    "price": 377.0
    }
   ],
   "PB": [
    {
-    "name": "Iyego Coffee Growers Co-operative Society Ltd",
-    "url": "/producer/8628/iyego_coffee_growers_cooperative_society_ltd/",
-    "county": "Murang'a",
-    "type": "Cooperative society",
-    "bags": 10,
-    "price": 355.0
+    "name": "Karatu Factory",
+    "url": "/producer/8556/karatu_factory/",
+    "county": "Kiambu",
+    "type": "Factory",
+    "bags": 6,
+    "price": 376.0
    },
    {
-    "name": "Marimira Factory",
-    "url": "/producer/8632/marimira_factory/",
+    "name": "Kiambwe Factory",
+    "url": "/producer/8977/kiambwe_factory/",
+    "county": "Kirinyaga",
+    "type": "Factory",
+    "bags": 8,
+    "price": 375.0
+   },
+   {
+    "name": "Wahundura Factory",
+    "url": "/producer/8690/wahundura_factory/",
     "county": "Murang'a",
     "type": "Factory",
     "bags": 6,
-    "price": 355.0
+    "price": 374.0
    },
    {
-    "name": "Ndundu Factory",
-    "url": "/producer/8570/ndundu_factory/",
+    "name": "Gatomboya Factory",
+    "url": "/producer/8823/gatomboya_factory/",
+    "county": "Nyeri",
+    "type": "Factory",
+    "bags": 6,
+    "price": 373.0
+   },
+   {
+    "name": "Kirura Factory",
+    "url": "/producer/8526/kirura_factory/",
     "county": "Kiambu",
     "type": "Factory",
-    "bags": 5,
-    "price": 343.0
+    "bags": 10,
+    "price": 372.0
    },
    {
-    "name": "Ruarai Factory",
-    "url": "/producer/8876/ruarai_factory/",
+    "name": "Tegu Factory",
+    "url": "/producer/8893/tegu_factory/",
     "county": "Nyeri",
     "type": "Factory",
     "bags": 8,
-    "price": 339.0
+    "price": 371.0
    },
    {
-    "name": "Ndima-Ini Factory",
-    "url": "/producer/8813/ndimaini_factory/",
+    "name": "Kagumoini Factory (Mugaga F.C.S. Ltd)",
+    "url": "/producer/8919/kagumoini_factory_mugaga_fcs_ltd/",
     "county": "Nyeri",
     "type": "Factory",
-    "bags": 11,
-    "price": 338.42
+    "bags": 7,
+    "price": 369.0
    },
    {
-    "name": "Theri",
-    "url": "/producer/8728/theri/",
-    "county": "Murang'a",
-    "type": "Factory",
-    "bags": 13,
-    "price": 335.0
-   },
-   {
-    "name": "Mutheru Factory",
-    "url": "/producer/8781/mutheru_factory/",
-    "county": "Murang'a",
+    "name": "Karinga Factory (Gitwe F.C.S. Ltd)",
+    "url": "/producer/8557/karinga_factory_gitwe_fcs_ltd/",
+    "county": "Kiambu",
     "type": "Factory",
     "bags": 6,
-    "price": 334.0
-   },
-   {
-    "name": "Kutere",
-    "url": "/producer/9724/kutere/",
-    "county": "Bungoma",
-    "type": "Factory",
-    "bags": 6,
-    "price": 334.0
+    "price": 369.0
    }
   ]
  },
@@ -348,173 +348,189 @@
   {
    "county": "Kericho",
    "slug": "kericho",
-   "growers": 43,
-   "tonnes": 182.6,
-   "aa": 328.02,
-   "ab": 321.1
-  },
-  {
-   "county": "Kiambu",
-   "slug": "kiambu",
-   "growers": 37,
-   "tonnes": 116.1,
-   "aa": 350.78,
-   "ab": 333.02
-  },
-  {
-   "county": "Nyeri",
-   "slug": "nyeri",
-   "growers": 21,
-   "tonnes": 78.6,
-   "aa": 373.19,
-   "ab": 346.83
-  },
-  {
-   "county": "Bungoma",
-   "slug": "bungoma",
-   "growers": 16,
-   "tonnes": 71.5,
-   "aa": 335.8,
-   "ab": 332.93
-  },
-  {
-   "county": "Kisii",
-   "slug": "kisii",
-   "growers": 24,
-   "tonnes": 57.8,
-   "aa": 334.58,
-   "ab": 323.77
-  },
-  {
-   "county": "Murang'a",
-   "slug": "murang-a",
-   "growers": 21,
-   "tonnes": 50.7,
-   "aa": 352.3,
-   "ab": 351.41
+   "growers": 56,
+   "tonnes": 256.6,
+   "aa": 326.34,
+   "ab": 321.57
   },
   {
    "county": "Kirinyaga",
    "slug": "kirinyaga",
+   "growers": 19,
+   "tonnes": 137.0,
+   "aa": 371.49,
+   "ab": 340.86
+  },
+  {
+   "county": "Kiambu",
+   "slug": "kiambu",
+   "growers": 35,
+   "tonnes": 115.8,
+   "aa": 373.99,
+   "ab": 354.47
+  },
+  {
+   "county": "Bungoma",
+   "slug": "bungoma",
    "growers": 15,
-   "tonnes": 32.4,
-   "aa": 369.41,
-   "ab": 344.06
+   "tonnes": 86.8,
+   "aa": 339.44,
+   "ab": 331.2
   },
   {
-   "county": "Nyamira",
-   "slug": "nyamira",
-   "growers": 3,
-   "tonnes": 14.4,
-   "aa": 325.24,
-   "ab": 322.1
+   "county": "Nyeri",
+   "slug": "nyeri",
+   "growers": 15,
+   "tonnes": 65.4,
+   "aa": 386.78,
+   "ab": 369.05
   },
   {
-   "county": "Nandi",
-   "slug": "nandi",
-   "growers": 8,
-   "tonnes": 11.3,
-   "aa": 335.13,
-   "ab": 310.69
+   "county": "Kisii",
+   "slug": "kisii",
+   "growers": 16,
+   "tonnes": 41.7,
+   "aa": 336.22,
+   "ab": 326.52
   },
   {
-   "county": "Trans Nzoia",
-   "slug": "trans-nzoia",
-   "growers": 4,
-   "tonnes": 6.8,
-   "aa": 326.0,
-   "ab": 324.22
-  },
-  {
-   "county": "Machakos",
-   "slug": "machakos",
-   "growers": 5,
-   "tonnes": 6.1,
-   "aa": 260.0,
-   "ab": 214.0
+   "county": "Murang'a",
+   "slug": "murang-a",
+   "growers": 15,
+   "tonnes": 33.7,
+   "aa": 337.26,
+   "ab": 339.24
   },
   {
    "county": "Embu",
    "slug": "embu",
+   "growers": 9,
+   "tonnes": 26.2,
+   "aa": 347.79,
+   "ab": 336.09
+  },
+  {
+   "county": "Baringo",
+   "slug": "baringo",
+   "growers": 1,
+   "tonnes": 21.3,
+   "aa": 333.0,
+   "ab": 327.0
+  },
+  {
+   "county": "Trans Nzoia",
+   "slug": "trans-nzoia",
    "growers": 3,
-   "tonnes": 5.1,
-   "aa": 345.0,
-   "ab": 330.0
+   "tonnes": 20.3,
+   "aa": 325.87,
+   "ab": 314.64
+  },
+  {
+   "county": "Nakuru",
+   "slug": "nakuru",
+   "growers": 2,
+   "tonnes": 13.9,
+   "aa": 255.0,
+   "ab": 266.47
+  },
+  {
+   "county": "Nandi",
+   "slug": "nandi",
+   "growers": 10,
+   "tonnes": 8.5,
+   "aa": 319.44,
+   "ab": 325.4
+  },
+  {
+   "county": "Meru",
+   "slug": "meru",
+   "growers": 4,
+   "tonnes": 5.7,
+   "aa": null,
+   "ab": 298.59
+  },
+  {
+   "county": "Nyamira",
+   "slug": "nyamira",
+   "growers": 2,
+   "tonnes": 5.6,
+   "aa": 324.22,
+   "ab": 330.67
   }
  ],
  "buyers": [
   {
    "name": "Kenyacof Ltd",
-   "lots": 189,
-   "tonnes": 224.7,
-   "share": 21.5,
-   "price": 317.94
+   "lots": 250,
+   "tonnes": 323.9,
+   "share": 23.5,
+   "price": 318.99
   },
   {
    "name": "Ibero Kenya Ltd",
-   "lots": 200,
-   "tonnes": 169.8,
-   "share": 16.3,
-   "price": 283.97
+   "lots": 268,
+   "tonnes": 298.0,
+   "share": 21.6,
+   "price": 298.42
   },
   {
    "name": "Dorman Limited",
-   "lots": 113,
-   "tonnes": 165.6,
-   "share": 15.9,
-   "price": 328.29
-  },
-  {
-   "name": "Taylor Winch(Coffee) Ltd",
-   "lots": 96,
-   "tonnes": 94.6,
-   "share": 9.1,
-   "price": 298.96
+   "lots": 118,
+   "tonnes": 204.9,
+   "share": 14.8,
+   "price": 352.93
   },
   {
    "name": "Louis Dreyfus Company Kenya Ltd",
-   "lots": 88,
-   "tonnes": 83.9,
-   "share": 8.0,
-   "price": 301.94
+   "lots": 185,
+   "tonnes": 182.9,
+   "share": 13.2,
+   "price": 312.45
   },
   {
-   "name": "Sondhi Trading Limited",
-   "lots": 37,
-   "tonnes": 45.9,
-   "share": 4.4,
-   "price": 337.86
+   "name": "Sasini (K) Limited",
+   "lots": 89,
+   "tonnes": 140.8,
+   "share": 10.2,
+   "price": 319.01
   },
   {
-   "name": "Africoff trading Company Ltd",
-   "lots": 33,
-   "tonnes": 42.5,
-   "share": 4.1,
-   "price": 236.56
+   "name": "Taylor Winch(Coffee) Ltd",
+   "lots": 48,
+   "tonnes": 54.0,
+   "share": 3.9,
+   "price": 335.71
   },
   {
    "name": "Global Mark Foods Ltd",
-   "lots": 58,
-   "tonnes": 37.3,
-   "share": 3.6,
-   "price": 130.78
+   "lots": 59,
+   "tonnes": 42.4,
+   "share": 3.1,
+   "price": 127.11
   },
   {
-   "name": "Javans Coffee Limited",
-   "lots": 15,
-   "tonnes": 33.5,
-   "share": 3.2,
-   "price": 342.25
+   "name": "Mumbi coffee Merchants ltd",
+   "lots": 29,
+   "tonnes": 29.9,
+   "share": 2.2,
+   "price": 326.72
   },
   {
    "name": "Star coffee (K) Ltd",
-   "lots": 30,
-   "tonnes": 32.8,
-   "share": 3.1,
-   "price": 337.25
+   "lots": 24,
+   "tonnes": 23.6,
+   "share": 1.7,
+   "price": 336.11
+  },
+  {
+   "name": "Africoff trading Company Ltd",
+   "lots": 14,
+   "tonnes": 23.5,
+   "share": 1.7,
+   "price": 200.67
   }
  ],
- "grower_share": 69,
- "sales_covered": 59,
+ "grower_share": 67,
+ "sales_covered": 60,
  "first_recent": "2025-07-08"
 }

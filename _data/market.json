@@ -7,19 +7,19 @@
   },
   {
    "first": "2025-07-08",
-   "last": "2026-11-24",
-   "sales": 59
+   "last": "2026-12-01",
+   "sales": 60
   }
  ],
  "first_sale": "2015-01-27",
- "last_sale": "2026-11-24",
- "sales": 263,
- "lots": 184031,
- "tonnes": 284516,
- "usd": 1259759908,
- "price": 221.39,
+ "last_sale": "2026-12-01",
+ "sales": 264,
+ "lots": 185190,
+ "tonnes": 285897,
+ "usd": 1268348505,
+ "price": 221.82,
  "buyer_count": 115,
- "mark_count": 3946,
+ "mark_count": 3976,
  "seasons": [
   {
    "season": "2014/15",
@@ -87,19 +87,19 @@
   },
   {
    "season": "2026/27",
-   "sales": 8,
-   "lots": 7473,
-   "tonnes": 7808,
-   "usd": 46731128,
-   "price": 299.25
+   "sales": 9,
+   "lots": 8632,
+   "tonnes": 9188,
+   "usd": 55319724,
+   "price": 301.03
   }
  ],
  "grades": [
   {
    "grade": "AB",
-   "lots": 45557,
-   "tonnes": 107535,
-   "price": 249.94,
+   "lots": 45824,
+   "tonnes": 108129,
+   "price": 250.38,
    "by_season": {
     "2014/15": 222.71,
     "2015/16": 226.0,
@@ -109,14 +109,14 @@
     "2019/20": 212.98,
     "2024/25": 389.85,
     "2025/26": 362.4,
-    "2026/27": 327.09
+    "2026/27": 327.48
    }
   },
   {
    "grade": "AA",
-   "lots": 33116,
-   "tonnes": 49353,
-   "price": 302.73,
+   "lots": 33350,
+   "tonnes": 49685,
+   "price": 303.04,
    "by_season": {
     "2014/15": 269.85,
     "2015/16": 254.55,
@@ -126,14 +126,14 @@
     "2019/20": 303.96,
     "2024/25": 411.85,
     "2025/26": 384.05,
-    "2026/27": 342.85
+    "2026/27": 343.9
    }
   },
   {
    "grade": "C",
-   "lots": 35234,
-   "tonnes": 47466,
-   "price": 202.04,
+   "lots": 35451,
+   "tonnes": 47636,
+   "price": 202.36,
    "by_season": {
     "2014/15": 179.78,
     "2015/16": 178.92,
@@ -143,14 +143,14 @@
     "2019/20": 152.16,
     "2024/25": 372.95,
     "2025/26": 330.77,
-    "2026/27": 297.66
+    "2026/27": 297.03
    }
   },
   {
    "grade": "MH",
-   "lots": 9791,
-   "tonnes": 22628,
-   "price": 117.0,
+   "lots": 9821,
+   "tonnes": 22681,
+   "price": 117.2,
    "by_season": {
     "2014/15": 99.92,
     "2015/16": 76.43,
@@ -160,14 +160,14 @@
     "2019/20": 85.62,
     "2024/25": 307.3,
     "2025/26": 242.96,
-    "2026/27": 213.39
+    "2026/27": 212.48
    }
   },
   {
    "grade": "PB",
-   "lots": 16455,
-   "tonnes": 12688,
-   "price": 238.86,
+   "lots": 16597,
+   "tonnes": 12760,
+   "price": 239.34,
    "by_season": {
     "2014/15": 216.42,
     "2015/16": 222.61,
@@ -177,14 +177,14 @@
     "2019/20": 203.6,
     "2024/25": 381.64,
     "2025/26": 351.92,
-    "2026/27": 317.82
+    "2026/27": 318.74
    }
   },
   {
    "grade": "T",
-   "lots": 11024,
-   "tonnes": 9828,
-   "price": 126.91,
+   "lots": 11089,
+   "tonnes": 9864,
+   "price": 127.2,
    "by_season": {
     "2014/15": 110.27,
     "2015/16": 93.77,
@@ -194,14 +194,14 @@
     "2019/20": 88.84,
     "2024/25": 326.68,
     "2025/26": 239.85,
-    "2026/27": 196.69
+    "2026/27": 197.99
    }
   },
   {
    "grade": "UG1",
-   "lots": 6793,
-   "tonnes": 9751,
-   "price": 153.99,
+   "lots": 6831,
+   "tonnes": 9785,
+   "price": 154.33,
    "by_season": {
     "2014/15": 143.19,
     "2015/16": 113.06,
@@ -211,14 +211,14 @@
     "2019/20": 105.83,
     "2024/25": 347.8,
     "2025/26": 278.44,
-    "2026/27": 249.56
+    "2026/27": 249.87
    }
   },
   {
    "grade": "ML",
-   "lots": 6467,
-   "tonnes": 7096,
-   "price": 72.55,
+   "lots": 6493,
+   "tonnes": 7114,
+   "price": 72.63,
    "by_season": {
     "2014/15": 73.91,
     "2015/16": 51.79,
@@ -228,14 +228,14 @@
     "2019/20": 53.82,
     "2024/25": 215.39,
     "2025/26": 149.45,
-    "2026/27": 93.59
+    "2026/27": 94.98
    }
   },
   {
    "grade": "TT",
-   "lots": 7902,
-   "tonnes": 6771,
-   "price": 185.96,
+   "lots": 7951,
+   "tonnes": 6796,
+   "price": 186.34,
    "by_season": {
     "2014/15": 174.09,
     "2015/16": 171.01,
@@ -245,14 +245,14 @@
     "2019/20": 145.67,
     "2024/25": 352.9,
     "2025/26": 308.52,
-    "2026/27": 270.15
+    "2026/27": 272.05
    }
   },
   {
    "grade": "UG2",
-   "lots": 5611,
-   "tonnes": 5763,
-   "price": 106.79,
+   "lots": 5647,
+   "tonnes": 5782,
+   "price": 106.99,
    "by_season": {
     "2014/15": 103.09,
     "2015/16": 76.67,
@@ -262,14 +262,14 @@
     "2019/20": 72.96,
     "2024/25": 296.44,
     "2025/26": 194.27,
-    "2026/27": 121.98
+    "2026/27": 127.44
    }
   },
   {
    "grade": "HE",
-   "lots": 2542,
-   "tonnes": 2312,
-   "price": 125.61,
+   "lots": 2560,
+   "tonnes": 2320,
+   "price": 125.97,
    "by_season": {
     "2014/15": 134.77,
     "2015/16": 118.14,
@@ -279,7 +279,7 @@
     "2019/20": 102.81,
     "2024/25": 298.66,
     "2025/26": 254.3,
-    "2026/27": 209.56
+    "2026/27": 211.9
    }
   },
   {
@@ -301,9 +301,9 @@
   },
   {
    "grade": "E",
-   "lots": 1042,
-   "tonnes": 775,
-   "price": 278.45,
+   "lots": 1060,
+   "tonnes": 783,
+   "price": 279.1,
    "by_season": {
     "2014/15": 263.58,
     "2015/16": 258.33,
@@ -313,14 +313,14 @@
     "2019/20": 185.76,
     "2024/25": 310.98,
     "2025/26": 331.36,
-    "2026/27": 333.19
+    "2026/27": 336.41
    }
   },
   {
    "grade": "SB",
-   "lots": 913,
-   "tonnes": 704,
-   "price": 65.4,
+   "lots": 921,
+   "tonnes": 709,
+   "price": 65.77,
    "by_season": {
     "2014/15": 56.26,
     "2015/16": 37.38,
@@ -330,18 +330,18 @@
     "2019/20": 37.98,
     "2024/25": 221.38,
     "2025/26": 127.26,
-    "2026/27": 81.27
+    "2026/27": 85.58
    }
   },
   {
    "grade": "NH",
-   "lots": 202,
-   "tonnes": 180,
-   "price": 295.89,
+   "lots": 206,
+   "tonnes": 181,
+   "price": 295.42,
    "by_season": {
     "2024/25": 341.1,
     "2025/26": 299.29,
-    "2026/27": 220.81
+    "2026/27": 221.02
    }
   },
   {
@@ -360,13 +360,13 @@
   },
   {
    "grade": "NL",
-   "lots": 155,
-   "tonnes": 91,
-   "price": 177.55,
+   "lots": 162,
+   "tonnes": 94,
+   "price": 174.94,
    "by_season": {
     "2024/25": 296.77,
     "2025/26": 170.56,
-    "2026/27": 143.69
+    "2026/27": 139.08
    }
   },
   {
@@ -400,56 +400,56 @@
  "top_buyers": [
   {
    "name": "Ibero Kenya Ltd",
-   "lots": 39965,
-   "tonnes": 60473,
-   "usd": 275916348,
+   "lots": 40233,
+   "tonnes": 60770,
+   "usd": 277694786,
    "share": 21.3,
-   "price": 228.13,
+   "price": 228.48,
    "seasons": 9
   },
   {
    "name": "Taylor Winch(Coffee) Ltd",
-   "lots": 27422,
-   "tonnes": 43578,
-   "usd": 182950893,
+   "lots": 27470,
+   "tonnes": 43632,
+   "usd": 183313344,
    "share": 15.3,
-   "price": 209.91,
+   "price": 210.07,
    "seasons": 9
   },
   {
    "name": "Dorman Limited",
-   "lots": 19629,
-   "tonnes": 37152,
-   "usd": 194720370,
+   "lots": 19747,
+   "tonnes": 37356,
+   "usd": 196166675,
    "share": 13.1,
-   "price": 262.06,
+   "price": 262.56,
    "seasons": 9
   },
   {
    "name": "Kenyacof Ltd",
-   "lots": 19578,
-   "tonnes": 30103,
-   "usd": 148782234,
+   "lots": 19828,
+   "tonnes": 30427,
+   "usd": 150848455,
    "share": 10.6,
-   "price": 247.12,
+   "price": 247.88,
    "seasons": 9
   },
   {
    "name": "Louis Dreyfus Company Kenya Ltd",
-   "lots": 15199,
-   "tonnes": 20374,
-   "usd": 88893876,
+   "lots": 15384,
+   "tonnes": 20557,
+   "usd": 90036536,
    "share": 7.2,
-   "price": 218.16,
+   "price": 219.0,
    "seasons": 9
   },
   {
    "name": "Diamond Coffee Ltd",
-   "lots": 6018,
-   "tonnes": 11490,
-   "usd": 44158411,
+   "lots": 6028,
+   "tonnes": 11499,
+   "usd": 44216322,
    "share": 4.0,
-   "price": 192.17,
+   "price": 192.27,
    "seasons": 9
   },
   {
@@ -463,29 +463,29 @@
   },
   {
    "name": "Sondhi Trading Limited",
-   "lots": 7166,
-   "tonnes": 8862,
-   "usd": 37528779,
+   "lots": 7176,
+   "tonnes": 8872,
+   "usd": 37601106,
    "share": 3.1,
-   "price": 211.75,
+   "price": 211.9,
    "seasons": 9
   },
   {
    "name": "Sasini (K) Limited",
-   "lots": 4190,
-   "tonnes": 7182,
-   "usd": 43465228,
-   "share": 2.5,
-   "price": 302.62,
+   "lots": 4279,
+   "tonnes": 7322,
+   "usd": 44363428,
+   "share": 2.6,
+   "price": 302.93,
    "seasons": 7
   },
   {
    "name": "Mumbi coffee Merchants ltd",
-   "lots": 3762,
-   "tonnes": 6075,
-   "usd": 28211668,
+   "lots": 3791,
+   "tonnes": 6105,
+   "usd": 28406914,
    "share": 2.1,
-   "price": 232.2,
+   "price": 232.66,
    "seasons": 9
   },
   {
@@ -511,7 +511,7 @@
    "lots": 2252,
    "tonnes": 3562,
    "usd": 4602665,
-   "share": 1.3,
+   "share": 1.2,
    "price": 64.6,
    "seasons": 6
   },
@@ -535,29 +535,29 @@
   },
   {
    "name": "Africoff trading Company Ltd",
-   "lots": 2047,
-   "tonnes": 2607,
-   "usd": 8124125,
+   "lots": 2061,
+   "tonnes": 2630,
+   "usd": 8218327,
    "share": 0.9,
-   "price": 155.84,
+   "price": 156.24,
    "seasons": 9
   },
   {
    "name": "Star coffee (K) Ltd",
-   "lots": 1673,
-   "tonnes": 2499,
-   "usd": 15024394,
+   "lots": 1697,
+   "tonnes": 2523,
+   "usd": 15182943,
    "share": 0.9,
-   "price": 300.58,
+   "price": 300.91,
    "seasons": 9
   },
   {
    "name": "Jowam Coffee Traders Ltd",
-   "lots": 1630,
-   "tonnes": 2458,
-   "usd": 11392635,
+   "lots": 1650,
+   "tonnes": 2476,
+   "usd": 11511385,
    "share": 0.9,
-   "price": 231.76,
+   "price": 232.48,
    "seasons": 8
   },
   {
@@ -571,11 +571,11 @@
   },
   {
    "name": "Global Mark Foods Ltd",
-   "lots": 2496,
-   "tonnes": 2013,
-   "usd": 7235663,
+   "lots": 2555,
+   "tonnes": 2056,
+   "usd": 7343501,
    "share": 0.7,
-   "price": 179.69,
+   "price": 178.61,
    "seasons": 3
   },
   {
@@ -616,11 +616,11 @@
   },
   {
    "name": "Josra Coffee traders Ltd",
-   "lots": 994,
-   "tonnes": 1422,
-   "usd": 8149302,
+   "lots": 999,
+   "tonnes": 1425,
+   "usd": 8167371,
    "share": 0.5,
-   "price": 286.46,
+   "price": 286.58,
    "seasons": 9
   },
   {
@@ -678,21 +678,21 @@
   },
   {
    "name": "Oaklands and Kofinaf Co Ltd",
-   "lots": 736,
-   "tonnes": 1482,
-   "price": 182.59
+   "lots": 738,
+   "tonnes": 1484,
+   "price": 182.55
+  },
+  {
+   "name": "Kapsaos Factory",
+   "lots": 427,
+   "tonnes": 1313,
+   "price": 290.62
   },
   {
    "name": "Mutati and Muthaite Ltd",
    "lots": 461,
    "tonnes": 1305,
    "price": 206.84
-  },
-  {
-   "name": "Kapsaos Factory",
-   "lots": 420,
-   "tonnes": 1291,
-   "price": 289.74
   },
   {
    "name": "Yara and Gatatha Farmers Company Ltd",
@@ -702,9 +702,9 @@
   },
   {
    "name": "Gakuyu-Ini Factory",
-   "lots": 497,
-   "tonnes": 1209,
-   "price": 268.22
+   "lots": 501,
+   "tonnes": 1219,
+   "price": 269.29
   },
   {
    "name": "Ruera and Kofinaf Company Ltd",
@@ -720,9 +720,9 @@
   },
   {
    "name": "Eaagads and Kofinaf Co Ltd",
-   "lots": 570,
+   "lots": 573,
    "tonnes": 1030,
-   "price": 191.12
+   "price": 191.11
   },
   {
    "name": "Songonyet Factory",
@@ -761,40 +761,46 @@
    "price": 293.14
   },
   {
+   "name": "Kiri Factory",
+   "lots": 369,
+   "tonnes": 897,
+   "price": 255.38
+  },
+  {
    "name": "Tinganga",
    "lots": 475,
    "tonnes": 890,
    "price": 201.26
   },
   {
-   "name": "Kiri Factory",
-   "lots": 358,
-   "tonnes": 878,
-   "price": 253.12
-  },
-  {
    "name": "Chepnorio Factory",
-   "lots": 402,
-   "tonnes": 877,
-   "price": 267.41
+   "lots": 406,
+   "tonnes": 879,
+   "price": 267.54
   },
   {
    "name": "Guama Factory",
-   "lots": 306,
+   "lots": 307,
    "tonnes": 872,
-   "price": 313.4
+   "price": 313.43
   },
   {
    "name": "Wahundura Factory",
-   "lots": 314,
+   "lots": 315,
    "tonnes": 864,
-   "price": 280.05
+   "price": 280.08
   },
   {
    "name": "Tatu and Kofinaf Company Ltd",
-   "lots": 382,
-   "tonnes": 858,
-   "price": 173.02
+   "lots": 386,
+   "tonnes": 861,
+   "price": 173.13
+  },
+  {
+   "name": "Toroton",
+   "lots": 222,
+   "tonnes": 836,
+   "price": 268.69
   },
   {
    "name": "Karimikui Factory",
@@ -803,16 +809,10 @@
    "price": 289.59
   },
   {
-   "name": "Toroton",
-   "lots": 217,
-   "tonnes": 809,
-   "price": 266.69
-  },
-  {
    "name": "Kiamara and Mathara Holdings Ltd",
-   "lots": 417,
-   "tonnes": 793,
-   "price": 217.58
+   "lots": 426,
+   "tonnes": 801,
+   "price": 218.8
   },
   {
    "name": "Muhugu",
@@ -834,9 +834,9 @@
   },
   {
    "name": "Machure",
-   "lots": 306,
-   "tonnes": 735,
-   "price": 224.89
+   "lots": 307,
+   "tonnes": 736,
+   "price": 224.82
   },
   {
    "name": "Bisembe Factory",
@@ -846,9 +846,15 @@
   },
   {
    "name": "Thimu Factory",
-   "lots": 275,
-   "tonnes": 723,
-   "price": 305.89
+   "lots": 276,
+   "tonnes": 726,
+   "price": 305.76
+  },
+  {
+   "name": "Sorwot Factory",
+   "lots": 447,
+   "tonnes": 709,
+   "price": 241.71
   },
   {
    "name": "Doondu Estate",
@@ -861,12 +867,6 @@
    "lots": 293,
    "tonnes": 696,
    "price": 266.2
-  },
-  {
-   "name": "Sorwot Factory",
-   "lots": 437,
-   "tonnes": 694,
-   "price": 241.78
   },
   {
    "name": "Kamundu",
@@ -888,9 +888,9 @@
   },
   {
    "name": "Karatina Factory",
-   "lots": 214,
-   "tonnes": 672,
-   "price": 251.7
+   "lots": 216,
+   "tonnes": 674,
+   "price": 252.2
   },
   {
    "name": "Muchagara Factory",
@@ -917,6 +917,12 @@
    "price": 255.2
   },
   {
+   "name": "Boma Factory",
+   "lots": 290,
+   "tonnes": 651,
+   "price": 216.77
+  },
+  {
    "name": "Bendor and Haco Industries Ltd",
    "lots": 346,
    "tonnes": 646,
@@ -924,15 +930,9 @@
   },
   {
    "name": "Gatomboya Factory",
-   "lots": 222,
-   "tonnes": 645,
-   "price": 269.9
-  },
-  {
-   "name": "Boma Factory",
-   "lots": 285,
-   "tonnes": 644,
-   "price": 215.37
+   "lots": 224,
+   "tonnes": 646,
+   "price": 269.97
   },
   {
    "name": "Kikai Factory",
@@ -966,9 +966,9 @@
   },
   {
    "name": "Githaka",
-   "lots": 243,
-   "tonnes": 599,
-   "price": 234.17
+   "lots": 245,
+   "tonnes": 602,
+   "price": 234.58
   }
  ]
 }

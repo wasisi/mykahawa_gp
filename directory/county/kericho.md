@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Kericho County"
 heading: "Coffee cooperatives, factories and estates in Kericho County"
-description: "380 coffee growers in Kericho County, Kenya: 140 factories, 103 cooperative societies, 60 estates, 36 small estates. Names and growers (CBK) codes."
-lead: "MyKahawa lists 380 coffee growers in Kericho County: 140 factories, 103 cooperative societies, 60 estates, 36 small estates."
+description: "383 coffee growers in Kericho County, Kenya: 140 factories, 103 cooperative societies, 62 estates, 36 small estates. Names and growers (CBK) codes."
+lead: "MyKahawa lists 383 coffee growers in Kericho County: 140 factories, 103 cooperative societies, 62 estates, 36 small estates."
 county: "Kericho"
 breadcrumbs:
   - title: Directory

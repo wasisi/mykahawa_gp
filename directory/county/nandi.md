@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Nandi County"
 heading: "Coffee cooperatives, factories and estates in Nandi County"
-description: "90 coffee growers in Nandi County, Kenya: 23 estates, 14 cooperative societies, 13 small estates, 2 factories. Names and growers (CBK) codes."
-lead: "MyKahawa lists 90 coffee growers in Nandi County: 23 estates, 14 cooperative societies, 13 small estates, 2 factories."
+description: "94 coffee growers in Nandi County, Kenya: 24 estates, 15 cooperative societies, 13 small estates, 2 factories. Names and growers (CBK) codes."
+lead: "MyKahawa lists 94 coffee growers in Nandi County: 24 estates, 15 cooperative societies, 13 small estates, 2 factories."
 county: "Nandi"
 breadcrumbs:
   - title: Directory

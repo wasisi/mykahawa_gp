@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Baringo County"
 heading: "Coffee cooperatives, factories and estates in Baringo County"
-description: "48 coffee growers in Baringo County, Kenya: 19 cooperative societies, 17 factories, 6 small estates, 2 estates. Names and growers (CBK) codes."
-lead: "MyKahawa lists 48 coffee growers in Baringo County: 19 cooperative societies, 17 factories, 6 small estates, 2 estates."
+description: "49 coffee growers in Baringo County, Kenya: 19 cooperative societies, 17 factories, 6 small estates, 3 estates. Names and growers (CBK) codes."
+lead: "MyKahawa lists 49 coffee growers in Baringo County: 19 cooperative societies, 17 factories, 6 small estates, 3 estates."
 county: "Baringo"
 breadcrumbs:
   - title: Directory

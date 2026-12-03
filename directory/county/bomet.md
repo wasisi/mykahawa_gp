@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Bomet County"
 heading: "Coffee cooperatives, factories and estates in Bomet County"
-description: "4 coffee growers in Bomet County, Kenya: 1 small estate. Names and growers (CBK) codes."
-lead: "MyKahawa lists 4 coffee growers in Bomet County: 1 small estate."
+description: "5 coffee growers in Bomet County, Kenya: 1 estate, 1 small estate. Names and growers (CBK) codes."
+lead: "MyKahawa lists 5 coffee growers in Bomet County: 1 estate, 1 small estate."
 county: "Bomet"
 breadcrumbs:
   - title: Directory
