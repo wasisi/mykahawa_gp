@@ -1,43 +1,43 @@
 {
- "growers_total": 3875,
+ "growers_total": 3894,
  "growers_mapped": 946,
  "grower_types": [
   {
    "type": "Small estate",
    "plural": "Small estates",
-   "count": 1382
+   "count": 1384
   },
   {
    "type": "Factory",
    "plural": "Factories",
-   "count": 1129
+   "count": 1132
   },
   {
    "type": "Cooperative society",
    "plural": "Cooperative societies",
-   "count": 613
+   "count": 615
   },
   {
    "type": "Estate",
    "plural": "Estates",
-   "count": 536
+   "count": 546
   },
   {
    "type": "Other",
    "plural": "Other",
-   "count": 215
+   "count": 217
   }
  ],
  "grower_counties": [
   {
    "county": "Kiambu",
    "slug": "kiambu",
-   "count": 829
+   "count": 830
   },
   {
    "county": "Kericho",
    "slug": "kericho",
-   "count": 383
+   "count": 388
   },
   {
    "county": "Meru",
@@ -62,7 +62,7 @@
   {
    "county": "Kisii",
    "slug": "kisii",
-   "count": 183
+   "count": 184
   },
   {
    "county": "Machakos",
@@ -77,7 +77,7 @@
   {
    "county": "Trans Nzoia",
    "slug": "trans-nzoia",
-   "count": 120
+   "count": 124
   },
   {
    "county": "Tharaka Nithi",
@@ -87,7 +87,7 @@
   {
    "county": "Nandi",
    "slug": "nandi",
-   "count": 94
+   "count": 96
   },
   {
    "county": "Bungoma",
@@ -97,7 +97,7 @@
   {
    "county": "Nakuru",
    "slug": "nakuru",
-   "count": 67
+   "count": 68
   },
   {
    "county": "Baringo",
@@ -117,12 +117,12 @@
   {
    "county": "Nyamira",
    "slug": "nyamira",
-   "count": 25
+   "count": 27
   },
   {
    "county": "Uasin Gishu",
    "slug": "uasin-gishu",
-   "count": 22
+   "count": 23
   },
   {
    "county": "Migori",

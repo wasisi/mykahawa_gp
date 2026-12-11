@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Trans Nzoia County"
 heading: "Coffee cooperatives, factories and estates in Trans Nzoia County"
-description: "120 coffee growers in Trans Nzoia County, Kenya: 45 small estates, 29 cooperative societies, 19 estates, 12 factories. Names and growers (CBK) codes."
-lead: "MyKahawa lists 120 coffee growers in Trans Nzoia County: 45 small estates, 29 cooperative societies, 19 estates, 12 factories."
+description: "124 coffee growers in Trans Nzoia County, Kenya: 46 small estates, 29 cooperative societies, 21 estates, 13 factories. Names and growers (CBK) codes."
+lead: "MyKahawa lists 124 coffee growers in Trans Nzoia County: 46 small estates, 29 cooperative societies, 21 estates, 13 factories."
 county: "Trans Nzoia"
 breadcrumbs:
   - title: Directory
