@@ -3,8 +3,8 @@
 layout: directory
 title: "Coffee growers in Nyamira County"
 heading: "Coffee cooperatives, factories and estates in Nyamira County"
-description: "27 coffee growers in Nyamira County, Kenya: 11 estates, 11 cooperative societies, 1 small estate. Names and growers (CBK) codes."
-lead: "MyKahawa lists 27 coffee growers in Nyamira County: 11 estates, 11 cooperative societies, 1 small estate."
+description: "28 coffee growers in Nyamira County, Kenya: 11 estates, 11 cooperative societies, 1 small estate. Names and growers (CBK) codes."
+lead: "MyKahawa lists 28 coffee growers in Nyamira County: 11 estates, 11 cooperative societies, 1 small estate."
 county: "Nyamira"
 breadcrumbs:
   - title: Directory

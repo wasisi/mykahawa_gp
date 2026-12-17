@@ -1,7 +1,7 @@
 {
  "season": "2026/27",
  "first_sale": "2025-07-08",
- "last_sale": "2026-12-08",
+ "last_sale": "2026-12-15",
  "brokers": [
   {
    "name": "Alliance Berries Limited",
@@ -9,14 +9,14 @@
    "nce_name": "Alliance Berries Limited",
    "cma_licence": "182",
    "website": "",
-   "lots": 12603,
-   "tonnes": 17587,
-   "usd": 121812875,
-   "price": 346.32,
+   "lots": 12870,
+   "tonnes": 17939,
+   "usd": 124174700,
+   "price": 346.11,
    "vs_market": 1.4,
-   "growers": 392,
+   "growers": 395,
    "bulk_share": 12,
-   "season_share": 18.2,
+   "season_share": 18.6,
    "counties": [
     "Nyeri",
     "Kiambu",
@@ -24,7 +24,7 @@
     "Murang'a"
    ],
    "first_sale": "2025-07-08",
-   "last_sale": "2026-12-08",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Kapsaos Factory",
@@ -48,6 +48,13 @@
      "price": 354.14
     },
     {
+     "name": "Mutati and Muthaite Ltd",
+     "url": "/producer/7932/mutati_and_muthaite_ltd/",
+     "county": "Kiambu",
+     "tonnes": 320.3,
+     "price": 342.82
+    },
+    {
      "name": "Kangocho Factory",
      "url": "/producer/8818/kangocho_factory/",
      "county": "Nyeri",
@@ -55,32 +62,32 @@
      "price": 352.71
     },
     {
-     "name": "Mutati and Muthaite Ltd",
-     "url": "/producer/7932/mutati_and_muthaite_ltd/",
-     "county": "Kiambu",
-     "tonnes": 302.7,
-     "price": 342.8
+     "name": "Chepnorio Factory",
+     "url": "/producer/9522/chepnorio_factory/",
+     "county": "Kericho",
+     "tonnes": 234.4,
+     "price": 342.37
     },
     {
      "name": "Kiamabara Factory",
      "url": "/producer/8920/kiamabara_factory/",
      "county": "Nyeri",
-     "tonnes": 232.9,
-     "price": 363.19
+     "tonnes": 233.2,
+     "price": 363.15
     },
     {
      "name": "Kieni Factory",
      "url": "/producer/8921/kieni_factory/",
      "county": "Nyeri",
-     "tonnes": 226.2,
-     "price": 365.38
+     "tonnes": 232.2,
+     "price": 365.43
     },
     {
-     "name": "Chepnorio Factory",
-     "url": "/producer/9522/chepnorio_factory/",
+     "name": "Sorwot Factory",
+     "url": "/producer/9547/sorwot_factory/",
      "county": "Kericho",
-     "tonnes": 220.8,
-     "price": 342.54
+     "tonnes": 225.7,
+     "price": 294.9
     },
     {
      "name": "Gichatha-Ini Factory",
@@ -88,13 +95,6 @@
      "county": "Nyeri",
      "tonnes": 218.9,
      "price": 333.85
-    },
-    {
-     "name": "Sorwot Factory",
-     "url": "/producer/9547/sorwot_factory/",
-     "county": "Kericho",
-     "tonnes": 216.4,
-     "price": 298.01
     }
    ]
   },
@@ -104,14 +104,14 @@
    "nce_name": "New Kenya Planters Co-operative Union PLC.",
    "cma_licence": "",
    "website": "",
-   "lots": 10602,
-   "tonnes": 11871,
-   "usd": 78104874,
-   "price": 328.97,
-   "vs_market": -0.8,
-   "growers": 599,
-   "bulk_share": 32,
-   "season_share": 22.1,
+   "lots": 10822,
+   "tonnes": 12209,
+   "usd": 80133621,
+   "price": 328.19,
+   "vs_market": -0.9,
+   "growers": 605,
+   "bulk_share": 33,
+   "season_share": 21.9,
    "counties": [
     "Machakos",
     "Meru",
@@ -119,7 +119,7 @@
     "Kericho"
    ],
    "first_sale": "2025-07-08",
-   "last_sale": "2026-12-08",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Yara and Gatatha Farmers Company Ltd",
@@ -199,14 +199,14 @@
    "nce_name": "Kirinyaga Slopes Coffee Brokerage Company Ltd",
    "cma_licence": "202",
    "website": "",
-   "lots": 5484,
-   "tonnes": 7650,
-   "usd": 52170240,
-   "price": 340.97,
+   "lots": 5591,
+   "tonnes": 7779,
+   "usd": 52952540,
+   "price": 340.37,
    "vs_market": 3.2,
-   "growers": 201,
+   "growers": 202,
    "bulk_share": 28,
-   "season_share": 6.3,
+   "season_share": 6.5,
    "counties": [
     "Kirinyaga",
     "Kericho",
@@ -214,14 +214,14 @@
     "Murang'a"
    ],
    "first_sale": "2025-07-29",
-   "last_sale": "2026-12-08",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Songonyet Factory",
      "url": "/producer/9580/songonyetfactory/",
      "county": "Kericho",
-     "tonnes": 291.8,
-     "price": 328.85
+     "tonnes": 298.4,
+     "price": 328.9
     },
     {
      "name": "Kagumo Factory (Mutira F.C.S. Ltd)",
@@ -229,6 +229,13 @@
      "county": "Kirinyaga",
      "tonnes": 218.2,
      "price": 352.45
+    },
+    {
+     "name": "Kiamara and Mathara Holdings Ltd",
+     "url": "/producer/7446/kiamara_and_mathara_holdings_ltd/",
+     "county": "Kiambu",
+     "tonnes": 178.3,
+     "price": 324.13
     },
     {
      "name": "Kiriaini Factory",
@@ -245,13 +252,6 @@
      "price": 366.58
     },
     {
-     "name": "Kiamara and Mathara Holdings Ltd",
-     "url": "/producer/7446/kiamara_and_mathara_holdings_ltd/",
-     "county": "Kiambu",
-     "tonnes": 162.8,
-     "price": 327.68
-    },
-    {
      "name": "Mutitu Factory (Mutira F.C.S. Ltd)",
      "url": "/producer/8965/mutitu_factory_mutira_fcs_ltd/",
      "county": "Kirinyaga",
@@ -266,6 +266,13 @@
      "price": 362.04
     },
     {
+     "name": "Kiri Factory",
+     "url": "/producer/9017/kiri_factory/",
+     "county": "Kirinyaga",
+     "tonnes": 133.6,
+     "price": 354.25
+    },
+    {
      "name": "Mbogo and Kagwathi Rumwe Ent.",
      "url": "/producer/7992/mbogo_and_kagwathi_rumwe_ent/",
      "county": "Murang'a",
@@ -273,18 +280,11 @@
      "price": 341.19
     },
     {
-     "name": "Kiri Factory",
-     "url": "/producer/9017/kiri_factory/",
+     "name": "Gakuyu-Ini Factory",
+     "url": "/producer/9009/gakuyuini_factory/",
      "county": "Kirinyaga",
-     "tonnes": 128.4,
-     "price": 356.66
-    },
-    {
-     "name": "Kabingara Factory",
-     "url": "/producer/9015/kabingara_factory/",
-     "county": "Kirinyaga",
-     "tonnes": 126.9,
-     "price": 353.55
+     "tonnes": 131.2,
+     "price": 383.41
     }
    ]
   },
@@ -294,14 +294,14 @@
    "nce_name": "Kipkelion Broker Company Ltd",
    "cma_licence": "152",
    "website": "",
-   "lots": 4756,
-   "tonnes": 5023,
-   "usd": 33446553,
-   "price": 332.93,
+   "lots": 4940,
+   "tonnes": 5333,
+   "usd": 35478080,
+   "price": 332.6,
    "vs_market": -1.3,
-   "growers": 274,
+   "growers": 279,
    "bulk_share": 19,
-   "season_share": 12.4,
+   "season_share": 13.3,
    "counties": [
     "Kericho",
     "Nandi",
@@ -309,7 +309,7 @@
     "Kisii"
    ],
    "first_sale": "2025-07-08",
-   "last_sale": "2026-12-08",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Toroton",
@@ -322,8 +322,22 @@
      "name": "Cherara Factory",
      "url": "/producer/9567/cherara_factory/",
      "county": "Kericho",
-     "tonnes": 180.1,
-     "price": 355.0
+     "tonnes": 189.2,
+     "price": 352.9
+    },
+    {
+     "name": "Koisagat Factory",
+     "url": "/producer/9553/koisagat_factory/",
+     "county": "Kericho",
+     "tonnes": 176.6,
+     "price": 333.9
+    },
+    {
+     "name": "Sombo Factory",
+     "url": "/producer/9534/sombo_factory/",
+     "county": "Kericho",
+     "tonnes": 164.4,
+     "price": 346.29
     },
     {
      "name": "Sorwot Factory",
@@ -333,46 +347,32 @@
      "price": 307.82
     },
     {
-     "name": "Koisagat Factory",
-     "url": "/producer/9553/koisagat_factory/",
-     "county": "Kericho",
-     "tonnes": 152.9,
-     "price": 336.73
-    },
-    {
-     "name": "Sombo Factory",
-     "url": "/producer/9534/sombo_factory/",
-     "county": "Kericho",
-     "tonnes": 142.7,
-     "price": 349.32
-    },
-    {
      "name": "Chepnorio Factory",
      "url": "/producer/9522/chepnorio_factory/",
      "county": "Kericho",
-     "tonnes": 126.6,
-     "price": 352.97
-    },
-    {
-     "name": "Laliat Factory",
-     "url": "/producer/9524/laliat_factory/",
-     "county": "Kericho",
-     "tonnes": 118.9,
-     "price": 342.55
-    },
-    {
-     "name": "Sereng",
-     "url": "/producer/9563/sereng/",
-     "county": "Kericho",
-     "tonnes": 117.8,
-     "price": 358.7
+     "tonnes": 139.7,
+     "price": 351.5
     },
     {
      "name": "Kipsinende Factory",
      "url": "/producer/9583/kipsinende_factory/",
      "county": "Kericho",
-     "tonnes": 112.7,
-     "price": 359.08
+     "tonnes": 127.2,
+     "price": 355.2
+    },
+    {
+     "name": "Sereng",
+     "url": "/producer/9563/sereng/",
+     "county": "Kericho",
+     "tonnes": 123.1,
+     "price": 357.32
+    },
+    {
+     "name": "Laliat Factory",
+     "url": "/producer/9524/laliat_factory/",
+     "county": "Kericho",
+     "tonnes": 120.4,
+     "price": 342.37
     },
     {
      "name": "Kapchepoi F.C.S.",
@@ -389,14 +389,14 @@
    "nce_name": "KCCE Marketing Agency Limited",
    "cma_licence": "189",
    "website": "",
-   "lots": 4905,
-   "tonnes": 4959,
-   "usd": 33098690,
-   "price": 333.75,
-   "vs_market": 0.2,
-   "growers": 166,
+   "lots": 4937,
+   "tonnes": 4995,
+   "usd": 33337257,
+   "price": 333.71,
+   "vs_market": 0.1,
+   "growers": 167,
    "bulk_share": 13,
-   "season_share": 6.4,
+   "season_share": 5.8,
    "counties": [
     "Embu",
     "Nyeri",
@@ -404,14 +404,14 @@
     "Kiambu"
    ],
    "first_sale": "2025-07-08",
-   "last_sale": "2026-12-08",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Lelu F.C.S. Ltd",
      "url": "/producer/9575/lelu_fcs_ltd/",
      "county": "Kericho",
-     "tonnes": 248.9,
-     "price": 317.94
+     "tonnes": 253.5,
+     "price": 318.08
     },
     {
      "name": "Ndaro-Ini Factory",
@@ -466,8 +466,8 @@
      "name": "Githaka",
      "url": "/producer/7786/githaka/",
      "county": "Kiambu",
-     "tonnes": 99.9,
-     "price": 321.52
+     "tonnes": 100.8,
+     "price": 321.31
     },
     {
      "name": "Boma Factory",
@@ -484,14 +484,14 @@
    "nce_name": "Coffee Estates Bourgeoisie Brokers Limited",
    "cma_licence": "210",
    "website": "",
-   "lots": 4015,
-   "tonnes": 3794,
-   "usd": 24762287,
-   "price": 326.33,
-   "vs_market": -1.4,
-   "growers": 292,
+   "lots": 4195,
+   "tonnes": 3975,
+   "usd": 25917010,
+   "price": 325.99,
+   "vs_market": -1.3,
+   "growers": 293,
    "bulk_share": 11,
-   "season_share": 8.4,
+   "season_share": 8.7,
    "counties": [
     "Kiambu",
     "Kericho",
@@ -499,14 +499,14 @@
     "Bungoma"
    ],
    "first_sale": "2025-07-08",
-   "last_sale": "2026-12-08",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Maakiou and Mawara Invest. Ltd",
      "url": "/producer/7460/maakiou_and_mawara_invest_ltd/",
      "county": "Kiambu",
-     "tonnes": 163.6,
-     "price": 357.18
+     "tonnes": 166.1,
+     "price": 355.97
     },
     {
      "name": "Kathare Factory",
@@ -519,8 +519,8 @@
      "name": "Oaklands and Kofinaf Co Ltd",
      "url": "/producer/7953/oaklands_and_kofinaf_co_ltd/",
      "county": "Kiambu",
-     "tonnes": 125.4,
-     "price": 297.78
+     "tonnes": 141.8,
+     "price": 300.81
     },
     {
      "name": "Mutonga Factory",
@@ -540,36 +540,36 @@
      "name": "Menu",
      "url": "/producer/9708/menu/",
      "county": "Bungoma",
-     "tonnes": 91.8,
-     "price": 360.33
+     "tonnes": 97.7,
+     "price": 358.44
     },
     {
      "name": "Mtaro and Socfinaf Company Ltd",
      "url": "/producer/7956/mtaro_and_socfinaf_company_ltd/",
      "county": "Kiambu",
-     "tonnes": 80.0,
-     "price": 286.47
+     "tonnes": 93.7,
+     "price": 290.65
+    },
+    {
+     "name": "Ntongoro Factory",
+     "url": "/producer/9142/ntongoro_factory/",
+     "county": "Meru",
+     "tonnes": 81.6,
+     "price": 329.3
     },
     {
      "name": "Eaagads and Kofinaf Co Ltd",
      "url": "/producer/7738/eaagads_and_kofinaf_co_ltd/",
      "county": "Kiambu",
-     "tonnes": 77.4,
-     "price": 300.99
-    },
-    {
-     "name": "Kiawamururu Factory",
-     "url": "/producer/8888/kiawamururu_factory/",
-     "county": "Nyeri",
-     "tonnes": 67.7,
-     "price": 361.04
+     "tonnes": 81.5,
+     "price": 300.69
     },
     {
      "name": "Lelu Factory",
      "url": "/producer/9576/lelu_factory/",
      "county": "Kericho",
-     "tonnes": 67.1,
-     "price": 304.37
+     "tonnes": 73.0,
+     "price": 305.95
     }
    ]
   },
@@ -579,12 +579,12 @@
    "nce_name": "Minnesota Coffee Marketers Limited",
    "cma_licence": "209",
    "website": "",
-   "lots": 3313,
-   "tonnes": 2601,
-   "usd": 16930205,
-   "price": 325.4,
+   "lots": 3376,
+   "tonnes": 2654,
+   "usd": 17239831,
+   "price": 324.8,
    "vs_market": -2.8,
-   "growers": 251,
+   "growers": 252,
    "bulk_share": 25,
    "season_share": 3.3,
    "counties": [
@@ -594,21 +594,21 @@
     "Kisii"
    ],
    "first_sale": "2025-07-08",
-   "last_sale": "2026-12-08",
+   "last_sale": "2026-12-15",
    "top_growers": [
+    {
+     "name": "Kianjibi and Rioki Estate Company Ltd",
+     "url": "/producer/7467/kianjibi_and_rioki_estate_company_ltd/",
+     "county": "Kiambu",
+     "tonnes": 65.1,
+     "price": 266.28
+    },
     {
      "name": "Lisura and Kin-Est Company Ltd",
      "url": "/producer/7473/lisura_and_kinest_company_ltd/",
      "county": "Kiambu",
      "tonnes": 60.0,
      "price": 314.8
-    },
-    {
-     "name": "Kianjibi and Rioki Estate Company Ltd",
-     "url": "/producer/7467/kianjibi_and_rioki_estate_company_ltd/",
-     "county": "Kiambu",
-     "tonnes": 56.6,
-     "price": 267.56
     },
     {
      "name": "Gitura-Jumatatu Factory",
@@ -639,6 +639,13 @@
      "price": 320.25
     },
     {
+     "name": "Riasakami",
+     "url": "/producer/11037/riasakami/",
+     "county": "",
+     "tonnes": 40.4,
+     "price": 341.92
+    },
+    {
      "name": "Ngunguru Factory",
      "url": "/producer/8895/ngunguru_factory/",
      "county": "Nyeri",
@@ -658,13 +665,6 @@
      "county": "Kiambu",
      "tonnes": 37.8,
      "price": 312.84
-    },
-    {
-     "name": "Riasakami",
-     "url": "/producer/11037/riasakami/",
-     "county": "",
-     "tonnes": 37.6,
-     "price": 343.52
     }
    ]
   },
@@ -674,14 +674,14 @@
    "nce_name": "Kinya Coffee Marketing Agency Ltd",
    "cma_licence": "181",
    "website": "",
-   "lots": 1598,
-   "tonnes": 2596,
-   "usd": 15798257,
-   "price": 304.27,
-   "vs_market": -3.5,
+   "lots": 1611,
+   "tonnes": 2627,
+   "usd": 15964140,
+   "price": 303.83,
+   "vs_market": -3.4,
    "growers": 95,
    "bulk_share": 35,
-   "season_share": 6.3,
+   "season_share": 5.7,
    "counties": [
     "Kisii",
     "Migori",
@@ -689,7 +689,7 @@
     "Nyamira"
    ],
    "first_sale": "2025-07-08",
-   "last_sale": "2026-12-08",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Kionyo Factory",
@@ -723,8 +723,8 @@
      "name": "Nyamache Factory",
      "url": "/producer/9855/nyamache_factory/",
      "county": "Kisii",
-     "tonnes": 56.3,
-     "price": 302.21
+     "tonnes": 57.7,
+     "price": 300.45
     },
     {
      "name": "Eaka Factory",
@@ -734,18 +734,18 @@
      "price": 267.79
     },
     {
+     "name": "Girango Factory",
+     "url": "/producer/9838/girango_factory/",
+     "county": "Kisii",
+     "tonnes": 54.2,
+     "price": 285.32
+    },
+    {
      "name": "Nyabonge",
      "url": "/producer/9789/nyabonge/",
      "county": "Kisii",
      "tonnes": 52.8,
      "price": 339.65
-    },
-    {
-     "name": "Girango Factory",
-     "url": "/producer/9838/girango_factory/",
-     "county": "Kisii",
-     "tonnes": 51.0,
-     "price": 288.75
     },
     {
      "name": "Marani Factory",
@@ -776,7 +776,7 @@
    "vs_market": -1.9,
    "growers": 69,
    "bulk_share": 30,
-   "season_share": 1.5,
+   "season_share": 1.3,
    "counties": [
     "Meru",
     "Makueni",
@@ -863,12 +863,12 @@
    "nce_name": "United Eastern Kenya Coffee Marketing Co. Ltd",
    "cma_licence": "158",
    "website": "",
-   "lots": 2080,
-   "tonnes": 2037,
-   "usd": 13317612,
-   "price": 326.84,
-   "vs_market": -3.4,
-   "growers": 104,
+   "lots": 2115,
+   "tonnes": 2071,
+   "usd": 13501592,
+   "price": 325.99,
+   "vs_market": -3.5,
+   "growers": 105,
    "bulk_share": 11,
    "season_share": 2.3,
    "counties": [
@@ -878,14 +878,14 @@
     "Nandi"
    ],
    "first_sale": "2025-07-08",
-   "last_sale": "2026-12-08",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Kibochis",
      "url": "/producer/11050/kibochis/",
      "county": "",
-     "tonnes": 223.7,
-     "price": 311.88
+     "tonnes": 240.4,
+     "price": 310.81
     },
     {
      "name": "Mogumo Nex",
@@ -895,6 +895,13 @@
      "price": 363.04
     },
     {
+     "name": "Newcheskaki F.C.S.",
+     "url": "/producer/13242/newcheskaki_f_c_s/",
+     "county": "Bungoma",
+     "tonnes": 99.9,
+     "price": 337.5
+    },
+    {
      "name": "Chebarus F.C.S.",
      "url": "/producer/12167/chebarusfcs/",
      "county": "Kericho",
@@ -902,11 +909,11 @@
      "price": 333.04
     },
     {
-     "name": "Newcheskaki F.C.S.",
-     "url": "/producer/13242/newcheskaki_f_c_s/",
-     "county": "Bungoma",
-     "tonnes": 96.3,
-     "price": 341.67
+     "name": "Kaliluni Factory",
+     "url": "/producer/9439/kaliluni_factory/",
+     "county": "Machakos",
+     "tonnes": 82.8,
+     "price": 327.53
     },
     {
      "name": "Labatai Estate",
@@ -914,13 +921,6 @@
      "county": "Nandi",
      "tonnes": 82.2,
      "price": 325.12
-    },
-    {
-     "name": "Kaliluni Factory",
-     "url": "/producer/9439/kaliluni_factory/",
-     "county": "Machakos",
-     "tonnes": 80.4,
-     "price": 327.44
     },
     {
      "name": "Labatai Estate",
@@ -940,8 +940,8 @@
      "name": "Muthunzuuni Factory",
      "url": "/producer/9459/muthunzuuni_factory/",
      "county": "Machakos",
-     "tonnes": 29.7,
-     "price": 335.43
+     "tonnes": 29.9,
+     "price": 335.09
     },
     {
      "name": "Ngoino Factory",
@@ -958,10 +958,10 @@
    "nce_name": "Mt. Elgon Coffee Marketing Agency",
    "cma_licence": "157",
    "website": "",
-   "lots": 1101,
-   "tonnes": 1401,
-   "usd": 9432953,
-   "price": 336.57,
+   "lots": 1152,
+   "tonnes": 1475,
+   "usd": 9895270,
+   "price": 335.51,
    "vs_market": -0.6,
    "growers": 29,
    "bulk_share": 37,
@@ -970,56 +970,56 @@
     "Bungoma"
    ],
    "first_sale": "2025-07-08",
-   "last_sale": "2026-12-01",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Kapkurungo",
      "url": "/producer/9714/kapkurungo/",
      "county": "Bungoma",
-     "tonnes": 204.8,
-     "price": 365.68
+     "tonnes": 208.4,
+     "price": 364.81
     },
     {
      "name": "Kutere",
      "url": "/producer/9724/kutere/",
      "county": "Bungoma",
-     "tonnes": 86.7,
-     "price": 347.73
+     "tonnes": 102.4,
+     "price": 346.37
     },
     {
      "name": "Kapsakisio Factory",
      "url": "/producer/9712/kapsakisio_factory/",
      "county": "Bungoma",
-     "tonnes": 62.8,
-     "price": 327.34
+     "tonnes": 69.2,
+     "price": 327.66
     },
     {
      "name": "Chebwek",
      "url": "/producer/11049/chebwek2/",
      "county": "",
-     "tonnes": 58.1,
-     "price": 363.01
+     "tonnes": 61.8,
+     "price": 361.27
     },
     {
      "name": "Chesiro",
      "url": "/producer/9742/chesiro/",
      "county": "Bungoma",
-     "tonnes": 57.6,
-     "price": 379.65
+     "tonnes": 60.4,
+     "price": 377.81
     },
     {
      "name": "Kitaban",
      "url": "/producer/12096/kitaban/",
      "county": "",
-     "tonnes": 53.1,
-     "price": 351.02
+     "tonnes": 56.3,
+     "price": 350.44
     },
     {
      "name": "Kapsacho",
      "url": "/producer/11659/kapsacho/",
      "county": "",
-     "tonnes": 46.8,
-     "price": 363.3
+     "tonnes": 50.5,
+     "price": 361.42
     },
     {
      "name": "Chepkube Factory",
@@ -1057,7 +1057,7 @@
    "vs_market": -0.0,
    "growers": 41,
    "bulk_share": 22,
-   "season_share": 0.6,
+   "season_share": 0.5,
    "counties": [
     "Murang'a",
     "Kiambu",
@@ -1139,26 +1139,121 @@
    ]
   },
   {
+   "name": "Nandi Coffee Co-operative Union Coffee Brokers Limited",
+   "slug": "nandi-coffee-co-operative-union-coffee-brokers-limited",
+   "nce_name": "Nandi Coffee Co-operative Union Coffee Brokers Ltd",
+   "cma_licence": "205",
+   "website": "",
+   "lots": 507,
+   "tonnes": 424,
+   "usd": 2671354,
+   "price": 314.86,
+   "vs_market": 0.6,
+   "growers": 59,
+   "bulk_share": 7,
+   "season_share": 3.0,
+   "counties": [
+    "Kericho",
+    "Nandi",
+    "Bungoma",
+    "Uasin Gishu"
+   ],
+   "first_sale": "2026-04-14",
+   "last_sale": "2026-12-15",
+   "top_growers": [
+    {
+     "name": "Toroton",
+     "url": "/producer/9627/toroton/",
+     "county": "Kericho",
+     "tonnes": 92.9,
+     "price": 307.07
+    },
+    {
+     "name": "Kapkiyai Factory",
+     "url": "/producer/9632/kapkiyai_factory/",
+     "county": "Kericho",
+     "tonnes": 51.3,
+     "price": 316.35
+    },
+    {
+     "name": "Meteitei",
+     "url": "/producer/11662/meteitei/",
+     "county": "",
+     "tonnes": 27.3,
+     "price": 333.99
+    },
+    {
+     "name": "Seiyot",
+     "url": "/producer/9638/seiyot/",
+     "county": "Kericho",
+     "tonnes": 13.1,
+     "price": 301.14
+    },
+    {
+     "name": "Kiptegat Iboi",
+     "url": "/producer/12199/kiptegat_iboi/",
+     "county": "",
+     "tonnes": 10.2,
+     "price": 330.4
+    },
+    {
+     "name": "Koimet",
+     "url": "/producer/10204/koimet/",
+     "county": "",
+     "tonnes": 9.6,
+     "price": 341.98
+    },
+    {
+     "name": "Ab Njoro Estate",
+     "url": "/producer/12661/ab_njoro_estate/",
+     "county": "Nandi",
+     "tonnes": 9.2,
+     "price": 332.23
+    },
+    {
+     "name": "Meiteitei F.C.S.",
+     "url": "/producer/12448/meiteitei_fcs/",
+     "county": "",
+     "tonnes": 8.1,
+     "price": 206.63
+    },
+    {
+     "name": "Mombwo F.C.S.",
+     "url": "/producer/12222/mombwo_fcs/",
+     "county": "",
+     "tonnes": 7.1,
+     "price": 310.17
+    },
+    {
+     "name": "Chepisas F.C.S.",
+     "url": "/producer/12332/chepisas_fcs/",
+     "county": "Nandi",
+     "tonnes": 6.1,
+     "price": 331.75
+    }
+   ]
+  },
+  {
    "name": "Caffora Coffee Company Limited",
    "slug": "caffora-coffee-company-limited",
    "nce_name": "Caffora Coffee Company Ltd",
    "cma_licence": "267",
    "website": "https://caffora.co.ke/",
-   "lots": 325,
-   "tonnes": 390,
-   "usd": 2521753,
-   "price": 323.26,
-   "vs_market": 1.1,
-   "growers": 23,
-   "bulk_share": 8,
-   "season_share": 2.1,
+   "lots": 348,
+   "tonnes": 406,
+   "usd": 2608827,
+   "price": 321.1,
+   "vs_market": 0.7,
+   "growers": 26,
+   "bulk_share": 9,
+   "season_share": 2.0,
    "counties": [
     "Kericho",
     "Nandi",
     "Machakos"
    ],
    "first_sale": "2026-07-28",
-   "last_sale": "2026-12-08",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Kibochis",
@@ -1233,114 +1328,19 @@
    ]
   },
   {
-   "name": "Nandi Coffee Co-operative Union Coffee Brokers Limited",
-   "slug": "nandi-coffee-co-operative-union-coffee-brokers-limited",
-   "nce_name": "Nandi Coffee Co-operative Union Coffee Brokers Ltd",
-   "cma_licence": "205",
-   "website": "",
-   "lots": 472,
-   "tonnes": 379,
-   "usd": 2377857,
-   "price": 313.38,
-   "vs_market": 0.7,
-   "growers": 54,
-   "bulk_share": 6,
-   "season_share": 3.0,
-   "counties": [
-    "Kericho",
-    "Nandi",
-    "Bungoma",
-    "Bomet"
-   ],
-   "first_sale": "2026-04-14",
-   "last_sale": "2026-12-08",
-   "top_growers": [
-    {
-     "name": "Toroton",
-     "url": "/producer/9627/toroton/",
-     "county": "Kericho",
-     "tonnes": 92.9,
-     "price": 307.07
-    },
-    {
-     "name": "Kapkiyai Factory",
-     "url": "/producer/9632/kapkiyai_factory/",
-     "county": "Kericho",
-     "tonnes": 38.4,
-     "price": 309.79
-    },
-    {
-     "name": "Meteitei",
-     "url": "/producer/11662/meteitei/",
-     "county": "",
-     "tonnes": 20.4,
-     "price": 332.48
-    },
-    {
-     "name": "Seiyot",
-     "url": "/producer/9638/seiyot/",
-     "county": "Kericho",
-     "tonnes": 13.1,
-     "price": 301.14
-    },
-    {
-     "name": "Koimet",
-     "url": "/producer/10204/koimet/",
-     "county": "",
-     "tonnes": 9.6,
-     "price": 341.98
-    },
-    {
-     "name": "Ab Njoro Estate",
-     "url": "/producer/12661/ab_njoro_estate/",
-     "county": "Nandi",
-     "tonnes": 9.2,
-     "price": 332.23
-    },
-    {
-     "name": "Meiteitei F.C.S.",
-     "url": "/producer/12448/meiteitei_fcs/",
-     "county": "",
-     "tonnes": 8.1,
-     "price": 206.63
-    },
-    {
-     "name": "Mombwo F.C.S.",
-     "url": "/producer/12222/mombwo_fcs/",
-     "county": "",
-     "tonnes": 7.1,
-     "price": 310.17
-    },
-    {
-     "name": "Kiptegat Iboi",
-     "url": "/producer/12199/kiptegat_iboi/",
-     "county": "",
-     "tonnes": 6.5,
-     "price": 327.82
-    },
-    {
-     "name": "Chepisas F.C.S.",
-     "url": "/producer/12332/chepisas_fcs/",
-     "county": "Nandi",
-     "tonnes": 6.1,
-     "price": 331.75
-    }
-   ]
-  },
-  {
    "name": "Ahadi Coffee Limited",
    "slug": "ahadi-coffee-limited",
    "nce_name": "Ahadi Coffee Ltd",
    "cma_licence": "266",
    "website": "https://ahadicoffee.com",
-   "lots": 416,
-   "tonnes": 282,
-   "usd": 1685437,
-   "price": 299.34,
-   "vs_market": -1.4,
-   "growers": 47,
-   "bulk_share": 17,
-   "season_share": 1.7,
+   "lots": 482,
+   "tonnes": 321,
+   "usd": 1882229,
+   "price": 293.11,
+   "vs_market": -1.9,
+   "growers": 50,
+   "bulk_share": 20,
+   "season_share": 1.8,
    "counties": [
     "Kiambu",
     "Embu",
@@ -1348,7 +1348,7 @@
     "Kericho"
    ],
    "first_sale": "2026-07-08",
-   "last_sale": "2026-12-08",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Ukweli Farm",
@@ -1365,11 +1365,25 @@
      "price": 316.53
     },
     {
+     "name": "Oltotoi",
+     "url": "/producer/12315/oltotoi/",
+     "county": "Embu",
+     "tonnes": 19.4,
+     "price": 180.34
+    },
+    {
      "name": "Wamuguma Factory",
      "url": "/producer/8561/wamuguma_factory/",
      "county": "Kiambu",
      "tonnes": 19.3,
      "price": 334.67
+    },
+    {
+     "name": "Makindi Banks Ltd",
+     "url": "/producer/7799/makindi_banks_ltd/",
+     "county": "Kiambu",
+     "tonnes": 19.0,
+     "price": 283.98
     },
     {
      "name": "Handege Factory",
@@ -1379,11 +1393,11 @@
      "price": 366.05
     },
     {
-     "name": "Makindi Banks Ltd",
-     "url": "/producer/7799/makindi_banks_ltd/",
-     "county": "Kiambu",
-     "tonnes": 14.9,
-     "price": 321.78
+     "name": "Swani Est and Swani Coffee Est. Ltd",
+     "url": "/producer/7985/swani_est_and_swani_coffee_est_ltd/",
+     "county": "Murang'a",
+     "tonnes": 11.4,
+     "price": 209.91
     },
     {
      "name": "Tieson Factory",
@@ -1393,20 +1407,6 @@
      "price": 327.74
     },
     {
-     "name": "Oltotoi",
-     "url": "/producer/12315/oltotoi/",
-     "county": "Embu",
-     "tonnes": 10.8,
-     "price": 158.29
-    },
-    {
-     "name": "Swani Est and Swani Coffee Est. Ltd",
-     "url": "/producer/7985/swani_est_and_swani_coffee_est_ltd/",
-     "county": "Murang'a",
-     "tonnes": 9.9,
-     "price": 212.62
-    },
-    {
      "name": "Kipsinende Factory",
      "url": "/producer/9583/kipsinende_factory/",
      "county": "Kericho",
@@ -1414,11 +1414,11 @@
      "price": 325.17
     },
     {
-     "name": "Nduma Factory",
-     "url": "/producer/8878/nduma_factory/",
-     "county": "Nyeri",
-     "tonnes": 7.5,
-     "price": 352.54
+     "name": "Aberdare Coffee Association",
+     "url": "/producer/12565/aberdare_coffeeassociation/",
+     "county": "Kiambu",
+     "tonnes": 8.1,
+     "price": 314.69
     }
    ]
   },
@@ -1520,12 +1520,12 @@
    "nce_name": "Bungoma Union Marketing Agency",
    "cma_licence": "184",
    "website": "",
-   "lots": 171,
-   "tonnes": 111,
-   "usd": 728015,
-   "price": 329.2,
-   "vs_market": 0.4,
-   "growers": 17,
+   "lots": 179,
+   "tonnes": 115,
+   "usd": 748782,
+   "price": 324.58,
+   "vs_market": 0.0,
+   "growers": 19,
    "bulk_share": 51,
    "season_share": 0.3,
    "counties": [
@@ -1533,14 +1533,14 @@
     "Trans Nzoia"
    ],
    "first_sale": "2025-08-12",
-   "last_sale": "2026-11-24",
+   "last_sale": "2026-12-15",
    "top_growers": [
     {
      "name": "Kamusinde Factory",
      "url": "/producer/9700/kamusinde_factory/",
      "county": "Bungoma",
-     "tonnes": 11.4,
-     "price": 353.55
+     "tonnes": 12.6,
+     "price": 348.81
     },
     {
      "name": "Mikhuyu F.C.S.",

@@ -1,43 +1,43 @@
 {
- "growers_total": 3894,
+ "growers_total": 3913,
  "growers_mapped": 946,
  "grower_types": [
   {
    "type": "Small estate",
    "plural": "Small estates",
-   "count": 1384
+   "count": 1389
   },
   {
    "type": "Factory",
    "plural": "Factories",
-   "count": 1132
+   "count": 1133
   },
   {
    "type": "Cooperative society",
    "plural": "Cooperative societies",
-   "count": 615
+   "count": 618
   },
   {
    "type": "Estate",
    "plural": "Estates",
-   "count": 546
+   "count": 547
   },
   {
    "type": "Other",
    "plural": "Other",
-   "count": 217
+   "count": 226
   }
  ],
  "grower_counties": [
   {
    "county": "Kiambu",
    "slug": "kiambu",
-   "count": 830
+   "count": 832
   },
   {
    "county": "Kericho",
    "slug": "kericho",
-   "count": 388
+   "count": 392
   },
   {
    "county": "Meru",
@@ -57,12 +57,12 @@
   {
    "county": "Kirinyaga",
    "slug": "kirinyaga",
-   "count": 210
+   "count": 211
   },
   {
    "county": "Kisii",
    "slug": "kisii",
-   "count": 184
+   "count": 185
   },
   {
    "county": "Machakos",
@@ -77,7 +77,7 @@
   {
    "county": "Trans Nzoia",
    "slug": "trans-nzoia",
-   "count": 124
+   "count": 125
   },
   {
    "county": "Tharaka Nithi",
@@ -87,7 +87,7 @@
   {
    "county": "Nandi",
    "slug": "nandi",
-   "count": 96
+   "count": 100
   },
   {
    "county": "Bungoma",
@@ -102,7 +102,7 @@
   {
    "county": "Baringo",
    "slug": "baringo",
-   "count": 49
+   "count": 50
   },
   {
    "county": "Makueni",
@@ -117,7 +117,7 @@
   {
    "county": "Nyamira",
    "slug": "nyamira",
-   "count": 27
+   "count": 28
   },
   {
    "county": "Uasin Gishu",
@@ -130,6 +130,11 @@
    "count": 20
   },
   {
+   "county": "Bomet",
+   "slug": "bomet",
+   "count": 6
+  },
+  {
    "county": "Taita Taveta",
    "slug": "taita-taveta",
    "count": 6
@@ -138,11 +143,6 @@
    "county": "Kisumu",
    "slug": "kisumu",
    "count": 6
-  },
-  {
-   "county": "Bomet",
-   "slug": "bomet",
-   "count": 5
   },
   {
    "county": "Elegeyo Marakwet",
