@@ -143,6 +143,19 @@
   "slug": "ahadi-coffee-limited"
  },
  {
+  "name": "Aincroft Limited",
+  "category": "Direct Sales Facilitators",
+  "group": "direct-sales",
+  "label": "Direct sales facilitators",
+  "license": "",
+  "website": "",
+  "status": "proposed",
+  "notice": "17836",
+  "notice_date": "2026-11-13",
+  "cma_licence": "",
+  "slug": ""
+ },
+ {
   "name": "Alanwood Limited",
   "category": "Coffee Dealers",
   "group": "coffee-exporters",
@@ -477,6 +490,19 @@
   "status": "",
   "notice": "",
   "notice_date": "",
+  "cma_licence": "",
+  "slug": ""
+ },
+ {
+  "name": "Black Soil Limited",
+  "category": "Coffee Dealers",
+  "group": "coffee-exporters",
+  "label": "Exporters and dealers",
+  "license": "",
+  "website": "",
+  "status": "proposed",
+  "notice": "17836",
+  "notice_date": "2026-11-13",
   "cma_licence": "",
   "slug": ""
  },
@@ -871,6 +897,19 @@
   "slug": ""
  },
  {
+  "name": "Da Bulls Limited",
+  "category": "Direct Sales Facilitators",
+  "group": "direct-sales",
+  "label": "Direct sales facilitators",
+  "license": "",
+  "website": "",
+  "status": "proposed",
+  "notice": "17836",
+  "notice_date": "2026-11-13",
+  "cma_licence": "",
+  "slug": ""
+ },
+ {
   "name": "DeKUT enterprises Company ltd",
   "category": "Grower Marketers",
   "group": "grower-marketers",
@@ -1131,6 +1170,19 @@
   "slug": ""
  },
  {
+  "name": "Elyson Capital Limited",
+  "category": "Coffee Dealers",
+  "group": "coffee-exporters",
+  "label": "Exporters and dealers",
+  "license": "",
+  "website": "",
+  "status": "proposed",
+  "notice": "17836",
+  "notice_date": "2026-11-13",
+  "cma_licence": "",
+  "slug": ""
+ },
+ {
   "name": "Embu Coffee Farmers Marketing Agency Limited",
   "category": "Coffee Brokers",
   "group": "coffee-brokers",
@@ -1179,6 +1231,19 @@
   "status": "",
   "notice": "",
   "notice_date": "",
+  "cma_licence": "",
+  "slug": ""
+ },
+ {
+  "name": "Emgii Group Limited",
+  "category": "Coffee Dealers",
+  "group": "coffee-exporters",
+  "label": "Exporters and dealers",
+  "license": "",
+  "website": "",
+  "status": "proposed",
+  "notice": "17836",
+  "notice_date": "2026-11-13",
   "cma_licence": "",
   "slug": ""
  },
@@ -1400,6 +1465,19 @@
   "status": "proposed",
   "notice": "12000",
   "notice_date": "2025-08-22",
+  "cma_licence": "",
+  "slug": ""
+ },
+ {
+  "name": "Gachiku Estate Coffee Limited",
+  "category": "Direct Sales Facilitators",
+  "group": "direct-sales",
+  "label": "Direct sales facilitators",
+  "license": "",
+  "website": "",
+  "status": "proposed",
+  "notice": "17836",
+  "notice_date": "2026-11-13",
   "cma_licence": "",
   "slug": ""
  },
@@ -2145,6 +2223,19 @@
   "slug": ""
  },
  {
+  "name": "Kenpride Limited",
+  "category": "Coffee Dealers",
+  "group": "coffee-exporters",
+  "label": "Exporters and dealers",
+  "license": "",
+  "website": "",
+  "status": "proposed",
+  "notice": "17836",
+  "notice_date": "2026-11-13",
+  "cma_licence": "",
+  "slug": ""
+ },
+ {
   "name": "Kenya Cooperative Coffee Exporters ltd",
   "category": "Coffee Dealers",
   "group": "coffee-exporters",
@@ -2492,6 +2583,19 @@
   "status": "",
   "notice": "",
   "notice_date": "",
+  "cma_licence": "",
+  "slug": ""
+ },
+ {
+  "name": "Magnastar Group Company Limited",
+  "category": "Coffee Dealers",
+  "group": "coffee-exporters",
+  "label": "Exporters and dealers",
+  "license": "",
+  "website": "",
+  "status": "proposed",
+  "notice": "17836",
+  "notice_date": "2026-11-13",
   "cma_licence": "",
   "slug": ""
  },
@@ -3770,19 +3874,6 @@
   "slug": ""
  },
  {
-  "name": "Sucastainability Kenya Ltd",
-  "category": "Commercial Marketing Agents",
-  "group": "marketing-agents",
-  "label": "Commercial marketing agents",
-  "license": "345",
-  "website": "",
-  "status": "",
-  "notice": "",
-  "notice_date": "",
-  "cma_licence": "",
-  "slug": ""
- },
- {
   "name": "Super Gibs Ltd",
   "category": "Coffee Dealers",
   "group": "coffee-exporters",
@@ -3867,6 +3958,19 @@
   "label": "Exporters and dealers",
   "license": "1674",
   "website": "",
+  "status": "",
+  "notice": "",
+  "notice_date": "",
+  "cma_licence": "",
+  "slug": ""
+ },
+ {
+  "name": "The Coffee Conduit Ltd",
+  "category": "Coffee Dealers",
+  "group": "coffee-exporters",
+  "label": "Exporters and dealers",
+  "license": "",
+  "website": "https://www.thecoffeeconduit.com",
   "status": "",
   "notice": "",
   "notice_date": "",
@@ -4221,6 +4325,19 @@
   "status": "proposed",
   "notice": "7605",
   "notice_date": "2026-05-22",
+  "cma_licence": "",
+  "slug": ""
+ },
+ {
+  "name": "Zazu Industries Limited",
+  "category": "Coffee Dealers",
+  "group": "coffee-exporters",
+  "label": "Exporters and dealers",
+  "license": "",
+  "website": "",
+  "status": "proposed",
+  "notice": "17836",
+  "notice_date": "2026-11-13",
   "cma_licence": "",
   "slug": ""
  },
