@@ -25,7 +25,7 @@ permalink: /directory/coffee-brokers.html
         <tbody>
           {% for b in B.brokers %}
           <tr>
-            <th scope="row"><a href="#{{ b.slug }}">{{ b.name }}</a></th>
+            <th scope="row"><a href="/directory/coffee-brokers/{{ b.slug }}.html">{{ b.name }}</a></th>
             <td class="num">{% include num.html n=b.lots %}</td>
             <td class="num">{% include num.html n=b.tonnes %}</td>
             <td class="num">{% if b.season_share %}{{ b.season_share }}%{% else %}–{% endif %}</td>
@@ -44,9 +44,10 @@ permalink: /directory/coffee-brokers.html
     {% if B.no_sales.size > 0 %}
     <h2 class="h4 mt-4">Licensed brokers with no auction sales in our records</h2>
     <ul>
-      {% for b in B.no_sales %}<li>{{ b.name }}{% if b.cma_licence != "" %} (CMA licence {{ b.cma_licence }}){% endif %}{% if b.address != "" %} <span class="text-muted small">{{ b.address }}</span>{% endif %}</li>{% endfor %}
+      {% for b in B.no_sales %}<li><a href="/directory/coffee-brokers/{{ b.slug }}.html">{{ b.name }}</a>{% if b.cma_licence != "" %} (CMA licence {{ b.cma_licence }}){% endif %}{% if b.address != "" %} <span class="text-muted small">{{ b.address }}</span>{% endif %}</li>{% endfor %}
     </ul>
     {% endif %}
+    <p class="mk-note">Open a broker's page for its website, latest auction sales, growers and buyers.</p>
   </div>
 </section>
 
@@ -58,7 +59,7 @@ permalink: /directory/coffee-brokers.html
       {% for b in B.brokers %}
       <div class="col-lg-6 mb-4">
         <div class="mk-chart-card h-100" id="{{ b.slug }}">
-          <h3 class="h4">{{ b.name }}</h3>
+          <h3 class="h4"><a href="/directory/coffee-brokers/{{ b.slug }}.html">{{ b.name }}</a></h3>
           <p class="mk-note mb-2">{% include num.html n=b.tonnes %} tonnes in {% include num.html n=b.lots %} lots, {{ b.first_sale | date: "%b %Y" }} to {{ b.last_sale | date: "%b %Y" }} · {{ b.growers }} growers{% if b.bulk_share > 0 %} · {{ b.bulk_share }}% bulk{% endif %}{% if b.cma_licence != "" %} · CMA licence {{ b.cma_licence }}{% endif %}{% if b.website != "" %} · <a href="{{ b.website }}" rel="noopener" target="_blank">website<span class="sr-only"> (opens in a new tab)</span></a>{% endif %}</p>
           {% if b.top_growers.size > 0 %}
           <ol class="mk-ranked mb-0">

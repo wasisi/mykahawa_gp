@@ -1691,18 +1691,28 @@
  "no_sales": [
   {
    "name": "Embu Coffee Farmers Marketing Agency Limited",
+   "slug": "embu-coffee-farmers-marketing-agency-limited",
    "cma_licence": "159",
    "address": "P.O. Box 21-60100, Nairobi",
    "website": ""
   },
   {
+   "name": "Gourmet Brokers Limited",
+   "slug": "gourmet-brokers-limited",
+   "cma_licence": "286",
+   "address": "P.O. Box 389-01020, Kenol",
+   "website": ""
+  },
+  {
    "name": "Meru South Coffee Marketing Company Limited",
+   "slug": "meru-south-coffee-marketing-company-limited",
    "cma_licence": "208",
    "address": "P.O. Box 40-60400, Chuka",
    "website": ""
   },
   {
    "name": "Wareng Coffee Marketing Agency Limited",
+   "slug": "wareng-coffee-marketing-agency-limited",
    "cma_licence": "243",
    "address": "P.O. Box 44-30100, Eldoret",
    "website": ""
